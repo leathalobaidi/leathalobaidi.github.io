@@ -222,6 +222,15 @@
 
         .project-header h2 { margin: 0; font-size: 1.5rem; }
 
+        .shelf-preview {
+            display: flex; align-items: end; gap: 2.5%; padding: 4% 5%;
+            margin-bottom: var(--spacing-md); background: #193631; border-radius: 4px;
+        }
+        .shelf-preview img {
+            width: 14.58%; aspect-ratio: 2/3; object-fit: contain; object-position: bottom;
+            filter: drop-shadow(2px 4px 3px #0005);
+        }
+
         .project-badges { display: flex; gap: var(--spacing-xs); flex-shrink: 0; flex-wrap: wrap; }
 
         .badge {
@@ -402,6 +411,23 @@
         <section id="projects" class="page-section">
             <h1>Projects</h1>
             <p style="color:var(--color-text-light);margin-bottom:var(--spacing-xl);">Things I've built — practical tools, translations, Chrome extensions, and data projects.</p>
+
+            <article class="project-card" id="bookshelf-project">
+                <div class="project-header">
+                    <h2>Leath’s Bookshelf</h2>
+                    <div class="project-badges"><span class="badge badge-v3">Interactive</span></div>
+                </div>
+                <a class="shelf-preview" href="/projects/bookshelf/" aria-label="Browse Leath’s Bookshelf">
+                    <img loading="lazy" src="/projects/bookshelf/covers/10813320.jpg" alt="">
+                    <img loading="lazy" src="/projects/bookshelf/covers/53349431.jpg" alt="">
+                    <img loading="lazy" src="/projects/bookshelf/covers/44767458.jpg" alt="">
+                    <img loading="lazy" src="/projects/bookshelf/covers/44002765.jpg" alt="">
+                    <img loading="lazy" src="/projects/bookshelf/covers/75665931.jpg" alt="">
+                    <img loading="lazy" src="/projects/bookshelf/covers/28503870.jpg" alt="">
+                </a>
+                <p class="project-description">I’ve grouped 934 books from my library into 24 themes, with a shelf of its own for Stripe Press. Browse the covers, follow a series or let the bookshelf pick a book for you.</p>
+                <div class="project-links"><a href="/projects/bookshelf/" class="project-link">Explore the bookshelf →</a></div>
+            </article>
 
             <article class="project-card" id="economics-database-project">
                 <div class="project-header"><h2>UK Economics Consultancy Database</h2><div class="project-badges"><span class="badge badge-mit">Data</span><span class="badge badge-v3">September 2026</span></div></div>
