@@ -222,6 +222,25 @@
 
         .project-header h2 { margin: 0; font-size: 1.5rem; }
 
+        .currency-preview {
+            position: relative; display: flex; align-items:center; justify-content:space-between;
+            background: #192f3d; color:#f8f1dc; padding:4.4% 5.5%; gap:5%;
+            text-decoration:none; border:0; border-radius:4px; margin-bottom:var(--spacing-md); overflow:hidden;
+        }
+        .currency-preview::before {
+            content:""; position:absolute; inset:0; pointer-events:none;
+            background:repeating-radial-gradient(ellipse at 13% 50%,transparent 0 3px,#b6c6b119 3px 4px);
+        }
+        .currency-preview:hover {color:#fff; border:0; background:#173e43}
+        .currency-preview span {position:relative; display:block; width:42%; font:400 clamp(29px,5vw,49px)/.98 var(--font-serif); letter-spacing:-.045em}
+        .currency-preview small {display:block; margin-bottom:1.3em; font:10px/1.4 monospace; text-transform:uppercase; letter-spacing:.12em; color:#d2c399}
+        .currency-preview img {position:relative; width:53%; height:auto; box-shadow:0 7px 17px #0005; transform:rotate(-4deg)}
+        @media(max-width:560px){
+            .currency-preview{padding:6.5% 5%}
+            .currency-preview span{font-size:clamp(22px,6.6vw,35px)}
+            .currency-preview small{font-size:8px;letter-spacing:.05em;margin-bottom:.75em}
+        }
+
         .shelf-preview {
             display: flex; align-items: end; gap: 2.5%; padding: 4% 5%;
             margin-bottom: var(--spacing-md); background: #193631; border-radius: 4px;
@@ -410,7 +429,24 @@
         <!-- ==================== PROJECTS ==================== -->
         <section id="projects" class="page-section">
             <h1>Projects</h1>
-            <p style="color:var(--color-text-light);margin-bottom:var(--spacing-xl);">Things I've built — practical tools, translations, Chrome extensions, and data projects.</p>
+            <p style="color:var(--color-text-light);margin-bottom:var(--spacing-xl);">An art exhibition, a personal library, translations, data projects and tools I’ve built.</p>
+
+            <article class="project-card" id="currency-of-ruin-project">
+                <div class="project-header">
+                    <h2>Currency of Ruin</h2>
+                    <div class="project-badges"><span class="badge badge-v3">Interactive exhibition</span></div>
+                </div>
+                <a class="currency-preview" href="/projects/currency-of-ruin/" aria-label="Open Currency of Ruin">
+                    <span><small>Iraq · 100 dinars</small>Currency<br>of Ruin</span>
+                    <img loading="lazy" decoding="async" width="1897" height="829" src="/projects/currency-of-ruin/mediac16c763ad2.webp" alt="The skyline of Baghdad emerges from the portrait on a blue Iraqi banknote study">
+                </a>
+                <p class="project-description">Whose face appears on money? Whose life is missing? I began with the Iraqi 100-dinar note, working the streets of Baghdad into Saddam Hussein’s portrait. Move a UV light across the artwork, turn the notes over or explore 96 studies of power and its consequences.</p>
+                <div class="project-links">
+                    <a class="project-link" href="/projects/currency-of-ruin/">See all 11 currencies →</a>
+                    <a class="project-link" href="/projects/currency-of-ruin/#archive">Comparison archive →</a>
+                    <a class="project-link" href="/projects/currency-of-ruin/#portraits">World index →</a>
+                </div>
+            </article>
 
             <article class="project-card" id="bookshelf-project">
                 <div class="project-header">
