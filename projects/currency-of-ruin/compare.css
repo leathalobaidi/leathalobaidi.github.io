@@ -636,10 +636,56 @@ html:has(#collection[open],.inspect-notes[open]) {overflow:hidden}
   #collection .folio-key{display:none}
 }
 
-html:not(.studio-edition) .early-venezuela[data-side="0"] .historical .official[src*="/revised/"],
-html:not(.studio-edition) #collection .upright .official[src*="/revised/"] {inset:0;width:100%;height:100%;transform:none;object-position:center}
-html:not(.studio-edition) #collection .upright .official[src*="/first/"],
-html:not(.studio-edition) :is([data-look=pair],[data-look=stack],[data-look=before]) .vertical .historical .official[src*="/first/"]{inset:0;width:100%;height:100%;transform:none;object-position:center}
-html:not(.studio-edition) :is([data-look=pair],[data-look=stack]) .vertical .compare-board{max-width:100%}
-html:not(.studio-edition) :is([data-look=pair],[data-look=stack],[data-look=before]) .vertical .compare-board .historical{aspect-ratio:2.29}
-html:not(.studio-edition) :is([data-look=pair],[data-look=stack]) .vertical .compare-board .intervention{max-width:26svh;margin:auto}
+/* Public references */
+.scan-links{display:block;line-height:1.65;margin-top:4px;letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.scan-links a{white-space:nowrap;text-underline-offset:3px}
+#collection .issued-toggle{font:var(--tiny);text-transform:uppercase;letter-spacing:.07em;color:var(--ink);border-bottom:1px solid;padding:5px 8px}
+#collection .issued-toggle:hover,#collection .issued-toggle[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#collection.issued-only .folio-pair:not([data-issued]),#collection.issued-only .read-syria{display:none}
+#collection.issued-only .folio-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr))}
+#collection.issued-only .world-tile{grid-template-rows:1fr;grid-template-columns:1fr}
+html:not(.studio-edition) .folio-caption i{font:italic clamp(12px,1vw,18px) Georgia;color:#785741;letter-spacing:0}
+html:not(.studio-edition) [data-issued] .folio-caption i{color:#14534f}
+@media(min-width:851px) and (max-width:1080px){
+  html:not(.studio-edition) .folio-caption small{display:none}
+  html:not(.studio-edition) .folio-caption i{margin-left:auto}
+}
+@media(max-width:620px),(max-height:610px){
+  #collection .issued-toggle{font-size:10px;padding:4px 5px;letter-spacing:0}
+  html:not(.studio-edition) .folio-caption i{font-size:11px}
+}
+@media(max-width:375px){
+  #collection .folio-key em{display:none}
+  html:not(.studio-edition) .folio-caption{gap:3px;font-size:13px}
+  html:not(.studio-edition) .folio-caption i{font-size:10px}
+}
+@media(max-height:520px) and (min-aspect-ratio:3/2){
+  html:not(.studio-edition) #collection .folio-key{display:block}
+  html:not(.studio-edition) #collection .folio-key em,html:not(.studio-edition) .folio-caption small{display:none}
+  html:not(.studio-edition) #collection .folio-head{flex-wrap:wrap}
+  html:not(.studio-edition) #collection .folio-actions{flex-grow:1}
+}
+@media print{
+  img[src*="notes/"]{visibility:hidden!important}
+}
+#portrait-guide .independent-paper .proof-left .proof-image,
+.independent-paper .world-pair>span:first-child{aspect-ratio:var(--scan-ratio)}
+.display-specimen .world-pair>span:first-child,
+#portrait-guide .display-specimen .proof-left .proof-image{container-type:inline-size}
+.display-specimen .world-pair>span:first-child::after,
+.display-specimen .proof-left .proof-image::after{
+  content:"SPECIMEN";position:absolute;left:64%;top:53%;transform:translate(-50%,-50%) rotate(-16deg);
+  font:bold 8cqw/1 Arial,sans-serif;letter-spacing:.01em;color:#281e21;text-shadow:0 0 2px white;pointer-events:none
+}
+@media(max-width:620px) and (min-height:670px){
+  #collection.issued-only .folio-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(8,minmax(0,1fr))}
+  #collection.issued-only .folio-pair{padding:3px 8px;gap:3px}
+  #collection.issued-only .folio-caption{flex-wrap:nowrap;font-size:clamp(14px,3.7vw,18px)}
+  #collection.issued-only .folio-caption small{width:auto;order:0;margin-left:auto;font-size:clamp(9px,2.55vw,12px)}
+  #collection.issued-only .folio-caption i{margin-left:4px}
+  #collection.issued-only .read-guide small{display:block;font-size:10px;letter-spacing:.08em;margin-bottom:4px}
+}
+@media(max-width:349px){
+  #collection.issued-only .folio-caption small{font-size:8px}
+  #collection.issued-only .folio-caption{letter-spacing:-.04em;gap:3px}
+}

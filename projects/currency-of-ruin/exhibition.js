@@ -1,3 +1,215 @@
+// A note is included here only when both sides can be shown together.
+const publicNotes = {
+  "04": {
+    "credit": "Reichsbank · Paul Scheurich",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:100_%D1%80%D0%B5%D0%B9%D1%85%D1%81%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_1935_%D0%B3%D0%BE%D0%B4%D0%B0..jpg",
+      "https://commons.wikimedia.org/wiki/File:100_%D1%80%D0%B5%D0%B9%D1%85%D1%81%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_1935_%D0%B3%D0%BE%D0%B4%D0%B0..jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      1.975309,
+      1.95122
+    ],
+    "detail": "Sides separated from one scan."
+  },
+  "05": {
+    "credit": "Gosbank USSR · Wikimedia Commons",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:SUR_100_1947_F.jpg",
+      "https://commons.wikimedia.org/wiki/File:SUR_100_1947_B.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      1.979381,
+      1.979381
+    ]
+  },
+  "06": {
+    "credit": "© أشرف اليماني · Wikimedia Commons",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:%D9%81%D8%A6%D9%87_%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%87_421.jpg",
+      "https://commons.wikimedia.org/wiki/File:%D9%81%D8%A6%D9%87_%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%87_426.jpg"
+    ],
+    "license": "CC BY-SA 4.0",
+    "ratios": [
+      2.10989,
+      2.167043
+    ],
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "07": {
+    "credit": "Reserve Bank of Zimbabwe · Camp0s",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Zimbabwe_$100_trillion_2009_Obverse.jpg",
+      "https://commons.wikimedia.org/wiki/File:Zimbabwe_$100_trillion_2009_Reverse.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.012579,
+      2.021053
+    ],
+    "detail": "Dated 2008, issued in 2009."
+  },
+  "09": {
+    "credit": "© vasillazarevic99 · Numista",
+    "sources": [
+      "https://en.numista.com/203659",
+      "https://en.numista.com/203659"
+    ],
+    "license": "CC BY 4.0",
+    "ratios": [
+      2.08243,
+      2.068966
+    ],
+    "href": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "10": {
+    "credit": "Ron Wise collection · Wikimedia Commons",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:ROL_100_1966_obverse.jpg",
+      "https://commons.wikimedia.org/wiki/File:ROL_100_1966_reverse.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.067669,
+      2.025316
+    ]
+  },
+  "11": {
+    "credit": "© hex7ech · Numista",
+    "sources": [
+      "https://en.numista.com/204067",
+      "https://en.numista.com/204067"
+    ],
+    "license": "CC BY-NC 4.0",
+    "ratios": [
+      2.269504,
+      2.248244
+    ],
+    "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "detail": "2007 series, printing dated 5 November 2015. Front rotated for display."
+  },
+  "inonu": {
+    "credit": "Central Bank of the Republic of Türkiye",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:E-4_10_TL_on.jpg",
+      "https://commons.wikimedia.org/wiki/File:E-4_10_TL_arka.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.235294,
+      2.235294
+    ],
+    "specimen": true,
+    "detail": "Official specimen, fourth issue."
+  },
+  "sukarno": {
+    "credit": "Indonesian Ministry of Finance · Bank Note Museum",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Indonesia_1964_1r_o.jpg",
+      "https://commons.wikimedia.org/wiki/File:Indonesia_1964_1r_r.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.0,
+      2.020202
+    ],
+    "detail": "Specimen label added for display."
+  },
+  "nkrumah": {
+    "credit": "Bank of Ghana",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:1_cedi_(1965).jpg",
+      "https://commons.wikimedia.org/wiki/File:1_cedi_(1965).jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.252688,
+      2.205263
+    ],
+    "detail": "Sides separated from one scan."
+  },
+  "libya": {
+    "credit": "© gyoschak · Numista",
+    "sources": [
+      "https://en.numista.com/204181",
+      "https://en.numista.com/204181"
+    ],
+    "license": "CC BY-NC-SA 4.0",
+    "ratios": [
+      2.055675,
+      2.033898
+    ],
+    "href": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "detail": "Licence applies to the scan."
+  },
+  "niyazov": {
+    "credit": "Central Bank of Turkmenistan",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:500_manat._T%C3%BCrkmenistan,_1995_a.jpg",
+      "https://commons.wikimedia.org/wiki/File:500_manat._T%C3%BCrkmenistan,_1995_b.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.012579,
+      2.004175
+    ]
+  },
+  "ja1": {
+    "credit": "Jordan Currency Board",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:ONE_JD_1949-obverse.jpg",
+      "https://commons.wikimedia.org/wiki/File:ONE_JD_1949-back.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      1.892744,
+      1.875
+    ],
+    "detail": "1949 law, 1950 issue."
+  },
+  "shah": {
+    "credit": "Iran Persian Gulf Forever (front) · Central Bank of Iran (reverse)",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:Banknote_of_second_Pahlavi_-_100_rials_(front).jpg",
+      "https://commons.wikimedia.org/wiki/File:Banknote_of_second_Pahlavi_-_100_rials_(rear).jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      1.983003,
+      2.0
+    ],
+    "detail": "Front released under CC0."
+  },
+  "tit": {
+    "credit": "Narodna Banka Jugoslavije",
+    "sources": [
+      "https://commons.wikimedia.org/wiki/File:5000-Yugoslav-dinar-1985_09.jpg",
+      "https://commons.wikimedia.org/wiki/File:5000-Yugoslav-dinar-1985_10.jpg"
+    ],
+    "license": "Public domain",
+    "ratios": [
+      2.222222,
+      2.064516
+    ]
+  }
+};
+const publicNote=key=>studioPlates?null:publicNotes[key];
+const hasScan=key=>!!(studioPlates||publicNote(key));
+const scanTitle=key=>publicNote(key)?.specimen?'Specimen':hasScan(key)?'Original':'Proof';
+const scanPath=(key,face)=>'notes/'+key+'-'+face+'.webp';
+function scanCredits(key){
+  const n=publicNote(key);
+  if(!n)return '';
+  const link=(url,label)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
+  const [front,back]=n.sources;
+  const source=front===back?link(front,'Both sides'):link(front,'Front')+' · '+link(back,'Reverse');
+  const license=n.href?link(n.href,n.license):n.license;
+  return `<span class="scan-links"><bdi>${n.credit}</bdi> · ${source} · ${license}<br>${n.detail?n.detail+' ':''}Web-sized scan · Simulated UV</span>`;
+}
+
+
 // The mark gives x and y in percent and its diameter relative to the shorter edge.
 // The face defaults to the front. Separate listed files are shared with earlier studies.
 const portraitScans = {
@@ -354,7 +566,20 @@ const humanCost = (() => {
     proofURLs.set(id,url);return url;
   }
 
+  function separatePaper(s){
+    return !!publicNote(s.key)&&['libya','inonu','sukarno','nkrumah','ja1'].includes(s.key);
+  }
+  function showSides(host,s,face,src){
+    const separate=separatePaper(s);
+    const [left,right]=host.querySelectorAll('img');
+    left.src=src;
+    right.src=separate?namePlate(s,face):src;
+    host.classList.toggle('independent-paper',separate);
+    host.classList.toggle('display-specimen',!!publicNote(s.key)&&s.key==='sukarno');
+    if(separate)host.style.setProperty('--scan-ratio',publicNote(s.key).ratios[fileIndex(face)]);
+  }
   function original(s,face){
+    if(publicNote(s.key))return scanPath(s.key,face);
     if(!studioPlates)return namePlate(s,face);
     const scan=portraitScans[s.key];
     const file=scan.files?.[fileIndex(face)]||`originals/world/${s.key}-${face}.jpg`;
@@ -363,14 +588,14 @@ const humanCost = (() => {
   function placement(s,face){
     const scan=portraitScans[s.key];
     const portrait=face===portraitFace(s);
-    if(!studioPlates){
+    if(!hasScan(s.key)||separatePaper(s)){
       const left=scan.mark[0]<=50;
       const x=left===portrait?22:78;
       return {x,y:50,portrait,upright:false,style:colour(scan.ink)+`;--x:${x}%;--y:50%;--diameter:85%;--ratio:2.195122`};
     }
     const upright=scan.vertical===face;
     const [x,y,d]=portrait?scan.mark:upright?[50,62,78]:[scan.mark[0]<50?69:31,50,72];
-    const ratio=scan.ratios[fileIndex(face)];
+    const ratio=(publicNote(s.key)||scan).ratios[fileIndex(face)];
     return {x,y,upright,portrait,style:colour(scan.ink)+`;--x:${x}%;--y:${y}%;--diameter:${d}%;--ratio:${ratio}`};
   }
   const guide=document.querySelector('#portrait-guide');
@@ -384,11 +609,12 @@ const humanCost = (() => {
     ${[.85,.8,.69,.54].map(k=>`<g transform="translate(100 100) scale(${k}) translate(-100 -100)">${rosette(36)}</g>`).join('')}</g></svg>
     <div><small>Currency of Ruin &nbsp; / &nbsp; Portraits since 1945</small>
     <h2>The cost of power</h2>
-    <p>${studioPlates?'On the left, the face a nation carried in its pockets. On the right, an engraving of what the portrait leaves out.':'Each artist’s proof carries a name on the left and a scene from that era on the right. Select a pair to explore the engraving under UV light.'}</p></div>
+    <p>${studioPlates?'On the left, the face a nation carried in its pockets. On the right, an engraving of what the portrait leaves out.':'On the left, a historical banknote, a marked specimen or an artist’s proof. On the right, a scene from that era. Choose Historical scans to see the banknotes under simulated UV light.'}</p></div>
     <button class="syrian-link">Syria &nbsp; / &nbsp; Both Assads ↗</button></div>
     <div class="world-filter">
       <input type="search" aria-label="Search portraits" placeholder="Search by country, name or event">
       <select aria-label="Which portraits to show"><option value="ERXNUP">All studies · ${studies.length}</option>
+      ${studioPlates?'':'<option value="issued">Historical scans · '+studies.filter(s=>hasScan(s.key)).length+'</option>'}
       <option value="ER">In power · ${main}</option>
       <option value="E">Political leaders</option><option value="R">Ruling monarchs</option>
       <option value="XNUP">Related studies · ${studies.length-main}</option></select>
@@ -437,7 +663,7 @@ const humanCost = (() => {
     visible=[];
     for(const {j,el} of cards){
       const s=studies[j];
-      el.hidden=!filter.value.includes(s.kind)||!terms.every(t=>s.search.includes(t));
+      el.hidden=!(filter.value==='issued'?hasScan(s.key):filter.value.includes(s.kind))||!terms.every(t=>s.search.includes(t));
       if(!el.hidden)visible.push(j);
     }
     index.querySelector('output').textContent=visible.length+' shown';
@@ -464,6 +690,7 @@ const humanCost = (() => {
   function compare(s){
     const {key,r,country,denomination,year}=s;
     const uv=mode==='uv',etching=mode==='print';
+    tools.querySelector('[data-show=original]').textContent=scanTitle(key);
     tools.querySelector('.assads').hidden=!['hafez','bashar'].includes(key);
     for(const [name,value] of Object.entries({side,person:key,show:mode})){
       studio.querySelectorAll('[data-'+name+']').forEach(b=>b.setAttribute('aria-pressed',b.dataset[name]===value));
@@ -483,15 +710,15 @@ const humanCost = (() => {
     board.classList.toggle('upright',upright);
     board.classList.toggle('threaded',!portrait);
     board.innerHTML=`<div class="proof-left" ${mode==='art'?'hidden':''}>
-        <small>${studioPlates?"Original":"Artist’s proof"} · ${face} <span>${denomination} · ${year}</span></small>
-        <button class="proof-image" aria-label="${mode==='original'?'Compare both notes':(studioPlates?'Enlarge original':'Enlarge artist’s proof')}"><img alt="${studioPlates?'Historical scan':'Artist’s proof'}, ${country}, ${denomination}, ${face}"></button>
+        <small>${hasScan(key)?scanTitle(key):"Artist’s proof"} · ${face} <span>${denomination} · ${year}</span></small>
+        <button class="proof-image" aria-label="${mode==='original'?'Compare both notes':(hasScan(key)?'Enlarge '+scanTitle(key).toLowerCase():'Enlarge artist’s proof')}"><img alt="${hasScan(key)?scanTitle(key):'Artist’s proof'}, ${country}, ${denomination}, ${face}"></button>
       </div>
       <div class="proof-right" ${mode==='original'?'hidden':''}><small>${uv?'UV light':'Artwork'} · ${face} <span>${r.event} · ${r.date}</span></small>
         <${uv?'div tabindex="0" role="img"':'button'} class="proof-image" aria-label="${uv?'Simulated UV light. Move with the arrow keys.':mode==='art'?'Compare both notes.':'Enlarge artwork.'} ${r.detail}">
           <img alt=""><span class="proof-layer"><span class="cost-mark">${die(r)}</span></span><i aria-hidden="true"></i>
         </${uv?'div':'button'}>
       </div>`;
-    board.querySelectorAll('img').forEach(img=>img.src=src);
+    showSides(board,s,side,src);
     const right=board.querySelector('.proof-right .proof-image');
     if(uv)moveLight(right,x,y);
     for(const button of board.querySelectorAll('button')){
@@ -539,7 +766,7 @@ const humanCost = (() => {
       <div><span class="cost-sources">${r.event} · ${r.date}</span>
       <p>${r.history}</p>${sources(r)}</div>
       <div class="proof-credits"><span class="cost-sources">Historical reference &nbsp; ${link(ref,s.label+' · '+year)} ${extra}</span>
-      <span class="cost-sources">${studioPlates?"Scans":"Source"} &nbsp; ${link(scan.source,scan.credit)}</span></div>`;
+      <span class="cost-sources">${scanCredits(s.key)||((studioPlates?'Scans':'Catalogue')+' &nbsp; '+link(scan.source,scan.credit))}</span></div>`;
   }
   function openStudy(j,focus=true,face=portraitFace(studies[j])){
     side=face;mode='pair';render(j);display('study');
@@ -588,8 +815,8 @@ const humanCost = (() => {
     el.classList.toggle('upright',upright);
     el.dataset.face=face;
     const src=original(s,face);
-    el.querySelectorAll('img').forEach(img=>img.src=src);
-    el.querySelector('.world-number').textContent=serial(j)+' · '+(face==='f'?'Front':'Reverse')+' ↗';
+    showSides(el,s,face,src);
+    el.querySelector('.world-number').textContent=(studioPlates?serial(j):scanTitle(s.key))+' · '+(face==='f'?'Front':'Reverse')+' ↗';
   }
   const flip=index.querySelector('.flip-wall');
   flip.onclick=()=>{
@@ -612,7 +839,15 @@ const humanCost = (() => {
   }
   input.oninput=filter.onchange=filterIndex;
   filterIndex();render(studies.findIndex(s=>s.key==='hafez'));display('index');
-  return {plate,caption,main,total:studies.length,openSyria,openIndex:()=>display('index',true)};
+  return {plate,caption,main,total:studies.length,openSyria,scans:studies.filter(s=>hasScan(s.key)).length,openIndex:(only=false)=>{
+    if(!studioPlates){
+      filter.value=only?'issued':'ERXNUP';
+      input.value='';
+      filterIndex();
+    }
+    if(!studioPlates){prevTop=0;fromCard=null}
+    display('index',true);
+  }};
 })();
 
 ;
@@ -637,7 +872,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
   const subjects=['Saddam Hussein','Kim Il Sung','National Assembly delegates','Justus von Liebig','Vladimir Lenin','Omar Mukhtar','Chiremba Balancing Rocks','Woman weaving a mat','Jovan Jovanović Zmaj','Nicolae Bălcescu','Simón Bolívar'];
   const faces=['Front','Reverse'];
   const kinds={cost:'Human cost',revised:'Revised studies',first:'First studies',sketch:'Sketchbook'};
-  const ways={pair:'Side by side',stack:'Stack',uv:'UV light',slide:'Slider',before:studioPlates?'Original':'Base study',after:'Artwork'};
+  const ways={pair:'Side by side',stack:'Stack',uv:'UV light',slide:'Slider',before:studioPlates?'Original':'Reference',after:'Artwork'};
   const aspect=[2.29,2.08,2.16,2,1.99,2,2,2.25,2.1,2.02,2.29];
   const local=path=>path.startsWith('originals/')?studioPlates.get(path):path;
   const iraqiFile=file=>local('studies/iraq/'+file+'.webp');
@@ -660,8 +895,9 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     <div class="compare-title">
       <small>02 &nbsp; / &nbsp; World studies &nbsp; · &nbsp; 11 currencies</small>
       <h3>${studioPlates?'The note and the artwork':'Eleven notes, reimagined'}</h3>
-      <p class="edition-caption">${studioPlates?'Compare each historical scan with the artist’s response.':'Compare two stages of each artwork. The catalogue links below each pair lead to the issued notes.'}</p>
+      <p class="edition-caption">${studioPlates?'Compare each historical scan with the artist’s response.':'The left panel shows a historical note or a labelled study. The right panel shows the artwork. Move the UV light to reveal the scene.'}</p>
       <a href="#collection">See all 11 pairs on one screen ↗</a>
+      ${studioPlates?'':'<a href="#originals">Originals only ↗</a>'}
       <a href="#portraits">Explore ${humanCost.total} studies ↗</a>
       <a href="#syria">Syria · Two portraits ↗</a>
     </div>
@@ -777,17 +1013,17 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
   function historical(entry){
     const {i,row,side}=entry, info=sources[i];
     const slot=one(row,'.historical'), link=one(row,'.source');
-    const base=studioPlates?'original':entry.edition==='first'?'revised':'first';
+    const key=number(i), base=hasScan(key)?'original':entry.edition==='first'?'revised':'first';
     if(slot.dataset.side===side+base)return;
     slot.dataset.side=side+base;
     const message=document.createElement('span');
     message.className='pending';
     message.textContent='Loading reference…';
     slot.replaceChildren(message);
-    link.href=info.url;
-    link.textContent=(studioPlates?info.credit:'Historical reference · '+info.credit)+' ↗';
+    link.href=key==='11'&&publicNote(key)?publicNote(key).sources[0]:info.url;
+    link.textContent=(publicNote(key)?'Catalogue':studioPlates?info.credit:'Historical reference · '+info.credit)+' ↗';
     const img=new Image();
-    img.alt=countries[i]+' · '+(studioPlates?years[i]+' · historical ':kinds[base]+' · ')+faces[side].toLowerCase();
+    img.alt=countries[i]+' · '+(hasScan(key)?years[i]+' · historical ':kinds[base]+' · ')+faces[side].toLowerCase();
     img.className='official';
     img.loading='lazy';
     img.decoding='async';
@@ -800,7 +1036,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
       message.textContent='The image could not load. Check your connection and reload.';
     };
     slot.append(img);
-    img.src=!studioPlates?'studies/'+base+'/'+number(i)+'-'+(side?'back':'front')+'.webp':i===0?iraq[side]:local('originals/'+info.file+'-'+(side?'back':'front')+'.jpg');
+    img.src=publicNote(key)?scanPath(key,side?'b':'f'):!studioPlates?'studies/'+base+'/'+number(i)+'-'+(side?'back':'front')+'.webp':i===0?iraq[side]:local('originals/'+info.file+'-'+(side?'back':'front')+'.jpg');
   }
   function paintEntry(entry){
     const {row,i,edition,board}=entry;
@@ -828,7 +1064,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     view.replaceChildren();
     const label=extra?extra[0]:kinds[edition];
     one(row,'.artist-name').textContent=label;
-    one(row,'.reference-name').textContent=studioPlates?(side?'Original reverse':'Original · '+subjects[i]):(edition==='first'?'Revised study':'First study');
+    one(row,'.reference-name').textContent=hasScan(number(i))?(side?'Original reverse':'Original · '+subjects[i]):(edition==='first'?'Revised study':'First study');
     one(row,'.historical').dataset.label=one(row,'.reference-name').textContent;
     view.dataset.label=label;
     if(sketch){
@@ -856,6 +1092,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
   function inspect(entry){
     const {row}=entry;
     enlarged=entry;
+    one(modal,'[data-look-button=before]').textContent=hasScan(number(entry.i))?'Original':'Base study';
     anchor=document.createElement('div');
     anchor.style.height=row.offsetHeight+'px';
     row.before(anchor);
@@ -888,7 +1125,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
         <div class="historical"></div><div class="intervention"></div>
         <div class="separator" aria-hidden="true"><span>↔</span></div>
       </div></div>
-      <div class="range-line"><span>${studioPlates?"Original":"Base study"}</span><input type="range" min="0" max="100" value="50"><span>Art</span></div>
+      <div class="range-line"><span>${hasScan(number(i))?"Original":"Base study"}</span><input type="range" min="0" max="100" value="50"><span>Art</span></div>
       <div class="uv-help">Move the light by touch, pointer or arrow keys.</div>
       <div class="study-actions">
         <div class="edition-links" role="group" aria-label="${countries[i]} versions">
@@ -899,7 +1136,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
       </div>
       <div class="study-meta">
         <p class="story" aria-live="polite"></p>
-        <div class="credit"><span class="positions"></span> · <a class="source" target="_blank" rel="noopener noreferrer"></a></div>
+        <div class="credit"><span class="positions"></span> · <a class="source" target="_blank" rel="noopener noreferrer"></a>${scanCredits(number(i))}</div>
       </div>
       ${i===7?'<p class="context">The 100 riel note predates Khmer Rouge rule. Its missing numbers in the revised study represent the abolition of money in 1975.</p>':''}`;
     const entry={i,row,board:one(row,'.compare-board'),side:0,edition:'cost'};
@@ -973,7 +1210,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
   collection.innerHTML=`
     <div class="folio-head">
       <h2 id="collection-name">Currency of Ruin</h2>
-      <div class="folio-key">${studioPlates?"Original":"Study"} <i>·</i> Artwork <em>Select a pair to enlarge</em></div>
+      <div class="folio-key">${studioPlates?'Original <i>·</i> Artwork':'<button class="issued-toggle" type="button" aria-pressed="false">Originals only</button>'}<em>Select a pair to enlarge</em></div>
       <div class="folio-actions">
         <select aria-label="Artwork for the collection">${chooseOptions(kinds)}<option hidden disabled value="mixed">Mixed versions</option></select>
         <div role="group" aria-label="Side for all pairs"><button data-face="0">Front</button><button data-face="1">Reverse</button></div>
@@ -987,8 +1224,9 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     const {i}=entry;
     const tile=document.createElement('button');
     tile.className='folio-pair';
+    tile.toggleAttribute('data-issued',hasScan(number(i)));
     tile.setAttribute('aria-haspopup','dialog');
-    tile.innerHTML=`<span class="folio-caption"><b>${number(i)}</b> ${countries[i]} <small>${years[i]}</small><i aria-hidden="true">↗</i></span>
+    tile.innerHTML=`<span class="folio-caption"><b>${number(i)}</b> ${countries[i]} <small>${years[i]}</small><i aria-hidden="true">${studioPlates?'':hasScan(number(i))?'Original ':'Study '}↗</i></span>
       <span class="folio-images" aria-hidden="true"><span></span><span></span></span>`;
     entry.tile=tile;
     tile.onclick=()=>{setLook('pair');inspect(entry)};
@@ -1006,7 +1244,27 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
   syria.className='read-syria';
   syria.setAttribute('aria-haspopup','dialog');
   syria.innerHTML='Syria <span>Both Assads</span> ↗';
-  read.onclick=()=>{guide.showModal();humanCost.openIndex()};
+  const allStudies=read.querySelector('span').innerHTML;
+  const toggle=one(collection,'.issued-toggle');
+  const totalScans=entries.filter(e=>hasScan(number(e.i))).length;
+  function selectOriginals(only){
+    if(!toggle)return;
+    collection.classList.toggle('issued-only',only);
+    toggle.setAttribute('aria-pressed',only);
+    toggle.textContent=only?'All 11 pairs':'Originals only · '+totalScans;
+    read.querySelector('span').innerHTML=only?`<small>World index</small>${humanCost.scans} more scans ↗<em>Originals and specimens</em>`:allStudies;
+    collection.scrollTop=0;
+  }
+  if(toggle)toggle.onclick=()=>{
+    const only=!collection.classList.contains('issued-only');
+    history.replaceState(history.state,'',only?'#originals':'#collection');
+    selectOriginals(only);
+  };
+  read.onclick=()=>{
+    const only=collection.classList.contains('issued-only');
+    if(only)history.replaceState(history.state,'','#world-originals');
+    guide.showModal();humanCost.openIndex(only);
+  };
   syria.onclick=()=>{guide.showModal();humanCost.openSyria()};
   panel.append(read,syria);
   grid.append(panel);
@@ -1025,7 +1283,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
       const frames=tile.querySelectorAll('.folio-images>span');
       tile.dataset.version=key;
       tile.classList.toggle('upright',i===10&&!side);
-      tile.setAttribute('aria-label','Enlarge '+countries[i]+' · '+years[i]+' · '+faces[side]+' · '+(studioPlates?(side?'Original':subjects[i]):'Artist’s study')+' and '+(kinds[edition]||iraqi[edition][0]));
+      tile.setAttribute('aria-label','Enlarge '+countries[i]+' · '+years[i]+' · '+faces[side]+' · '+(hasScan(number(i))?(side?'Original':'Original · '+subjects[i]):'Artist’s study')+' and '+(kinds[edition]||iraqi[edition][0]));
       [scan,study].forEach((source,j)=>{
         if(!source){frames[j].textContent='Scan missing';return}
         const copy=source.cloneNode(true);
@@ -1047,6 +1305,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     refreshCollection();
   });
   function showCollection(){
+    selectOriginals(['#originals','#world-originals'].includes(location.hash));
     if(collection.open)return;
     dim();
     refreshCollection();
@@ -1061,16 +1320,16 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     document.getElementById('archive').scrollIntoView({behavior:'instant'});
   };
   collection.onclose=()=>{
-    if(location.hash==='#collection')history.replaceState(history.state,'',location.href.split('#')[0]);
+    if(['#collection','#originals'].includes(location.hash))history.replaceState(history.state,'',location.href.split('#')[0]);
   };
   function routeCollection(){
-    if(['#collection','#syria','#portraits'].includes(location.hash)){
+    if(['#collection','#syria','#portraits','#originals','#world-originals'].includes(location.hash)){
       showCollection();
-      if(location.hash!=='#collection'){
+      if(['#syria','#portraits','#world-originals'].includes(location.hash)){
         if(!guide.open)guide.showModal();
         if(location.hash==='#syria')humanCost.openSyria();
-        else humanCost.openIndex();
-      }
+        else humanCost.openIndex(location.hash==='#world-originals');
+      }else if(guide.open)guide.close();
     }
     else if(collection.open){
       if(guide.open)guide.close();
@@ -1079,6 +1338,7 @@ function installComparisons({names,years,images,iraq,pics,anfal,montage,cuts,dim
     }
   }
   guide.addEventListener('close',()=>{
+    if(location.hash==='#world-originals')history.replaceState(history.state,'','#originals');
     if(['#syria','#portraits'].includes(location.hash))history.replaceState(history.state,'','#collection');
   });
   window.addEventListener('hashchange',routeCollection);
@@ -1280,7 +1540,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.open)stop()});
 ;(()=>{
 const iraq=studioPlates?['media73ad734353.jpeg','mediadb52428821.jpeg'].map(path=>studioPlates.get(path)):['studies/first/01-front.webp','studies/first/01-back.webp'],anfal='media9d84b28fda.webp',montage=document.querySelector('#archive figure img').src;
 const names=['Iraq · Saddam Hussein','North Korea · Kim Il Sung','China · Mao Zedong','Germany · Adolf Hitler','Soviet Union · Joseph Stalin','Libya · Muammar Gaddafi','Zimbabwe · Robert Mugabe','Cambodia · Pol Pot','Yugoslavia · Slobodan Milošević','Romania · Nicolae Ceaușescu','Venezuela · Hugo Chávez'];
-const years=['100 dinars · 2002','100 won · 1992','10 yuan · 1965','100 Reichsmark · 1935','100 roubles · 1947','10 dinars · 1980','100 trillion dollars · 2008','100 riel · 1972–74','500 billion dinara · 1993','100 lei · 1966','100 bolívares · 2007'];
+const years=['100 dinars · 2002','100 won · 1992','10 yuan · 1965','100 Reichsmark · 1935','100 roubles · 1947','10 dinars · 1980','100 trillion dollars · 2008','100 riel · 1972–74','500 billion dinara · 1993','100 lei · 1966',studioPlates?'100 bolívares · 2007':'100 bolívares · 2015'];
 const cuts=[[7,6,512,204],[532,3,493,207],[1044,3,478,207],[13,274,505,204],[538,274,485,204],[1045,274,473,204],[12,539,504,187],[538,539,485,187],[1048,539,470,187],[14,787,502,168],[540,787,479,168]];
 const bar='<div class="switches"><button>'+(studioPlates?'Original':'First study')+'</button><button>UV light</button><button>Artwork</button></div>';
 function wire(el,controls){

@@ -1,4 +1,4 @@
-// Public pages show the artist’s own impressions. The studio link adds catalogue photographs.
+// Public pages use a selection of scans. Studio access keeps the full set separate.
 let studioPlates=null;
 const studioReady=async()=>{
   const token=location.hash.match(/^#(archive|portraits|syria|collection|exhibition)~([\w-]{43})$/);
@@ -41,9 +41,9 @@ const studioReady=async()=>{
 (async()=>{
   await studioReady();
   const asset=document.createElement('script');
-  asset.src='exhibition.js?v=1';
+  asset.src='exhibition.js?v=2';
   asset.onload=()=>{
-    if(location.hash && !['#collection','#syria','#portraits'].includes(location.hash)){
+    if(location.hash && !['#collection','#syria','#portraits','#originals','#world-originals'].includes(location.hash)){
       const target=document.getElementById(location.hash.slice(1));
       if(target)target.scrollIntoView({behavior:'instant'});
     }
