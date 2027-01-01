@@ -121,7 +121,7 @@ header,section,footer{background:linear-gradient(90deg,#95b6ab26,transparent 20%
 .specimen img,.specimen .vision,.under,.artwork{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:crosshair;margin:0;animation:none;box-shadow:none}
 .vision{background:#132346;opacity:0;pointer-events:none;mask-image:radial-gradient(circle var(--radius) at var(--cx) var(--cy),black 0 73%,#000b 88%,transparent 100%);transition:opacity .25s}
 [data-view=uv] .specimen .vision,.specimen.full .vision{opacity:1}
-[data-view=uv] .specimen:not(.full) .under{filter:grayscale(.55) brightness(.67) sepia(.18) hue-rotate(177deg)}
+[data-view=uv] .specimen:not(.full) .under{filter:none}
 .specimen.full .vision{mask-image:none}
 [data-view=uv] .vision:not(.full){box-shadow:inset 0 0 30px #7566ff}
 .specimen:not(.full) .artwork{filter:saturate(1.28) contrast(1.09)}
@@ -196,7 +196,7 @@ header .hint{font-size:16px}#modes{width:95vw}#modes button{flex:auto;padding-in
 }
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 #world .specimen img.under{transform:none!important;height:100%!important;object-fit:contain!important}</style><style>.editions{display:flex;align-items:center;justify-content:center;position:relative;z-index:24;background:#142f43;color:#fff8df;border-bottom:3px double #b8a57e;gap:clamp(2px,1vw,18px);padding:5px 0}.editions a{font:clamp(10px,1.1vw,13px)/1.4 monospace;text-decoration:none;text-transform:uppercase;letter-spacing:.045em;padding:12px clamp(6px,1.3vw,20px);color:inherit}.editions a[aria-current],.editions a:hover,.editions a:focus-visible{background:#eadab6;color:#152f43}</style><div class="editions" role="navigation" aria-label="Site versions"><a href="/art/currency-of-ruin/">12 notes</a><a href="/art/currency-of-ruin/previous/" aria-current="page">Previous version</a><a href="/art/currency-of-ruin/v2/">V2</a></div><nav><a href="/#art">← Art</a><a href="#works">Collection</a><a href="#archive">World studies</a><a href="/projects/currency-of-ruin/#collection">Compare notes ↗</a><a href="#river">River</a><a href="#reader">Essays</a><a href="#contact">Contact</a></nav>
-<header><div id="engraving"></div><small>Leath Al Obaidi &nbsp; · &nbsp; London</small><h1>Currency <i>of</i> Ruin</h1><div class="issue">IRAQ &nbsp; / &nbsp; 100 DINARS &nbsp; / &nbsp; 2002</div><div class="plate"><img src="/projects/currency-of-ruin/mediac16c763ad2.webp" alt="Blue Iraqi study showing a portrait merging with the skyline"></div><div class="legend"><small>Study II &nbsp; / &nbsp; Baghdad</small><a href="#reel">Turn the note ↓</a></div></header>
+<header><div id="engraving"></div><small>Leath Al Obaidi &nbsp; · &nbsp; London</small><h1>Currency <i>of</i> Ruin</h1><div class="issue">IRAQ &nbsp; / &nbsp; 100 DINARS &nbsp; / &nbsp; 2002</div><div class="plate"><img src="/art/currency-of-ruin/0.jpg" alt="Original Iraqi 100 dinar banknote"></div><div class="legend"><small>Study II &nbsp; / &nbsp; Baghdad</small><a href="#reel">Turn the note ↓</a></div></header>
 <section id=works><article><div><small>01 &nbsp; / &nbsp; Iraq</small><h2>Baghdad, 100 dinars</h2><p>On Iraq’s 100 dinar note from 2002, Saddam Hussein takes up most of the space on the right. I kept the outline of his face and drew Baghdad into it.</p><p>In my first study, smoke rises over Baghdad during the invasion of 2003. When I turned the note over, I wanted to see the city from the pavement. That’s where I put the people walking past the damaged buildings.</p></div><figure><div id=display></div><figcaption id=caption aria-live=polite></figcaption><div class=row><button onclick="show(0)">Portrait</button><button onclick="show(1)">Study I</button><button onclick="show(2)">Reverse</button><button onclick="show(3)">Uncut sheet</button></div></figure></article></section>
 <section id=archive><article><div><small>02 &nbsp; / &nbsp; Sketchbook</small><h2>The first sketches</h2><p>I laid the notes out together to see how much room each designer gave the ruler. On some, there’s barely space for a building beside him.</p><p>These are working drawings. The Cambodian note is imaginary. The Khmer Rouge abolished money in 1975.</p></div><figure><img src="/projects/currency-of-ruin/media7c321bc583.webp" alt="Early montage of banknote compositions"><figcaption>Working studies &nbsp; / &nbsp; Power Leaves a Trace</figcaption></figure></article></section>
 <section id=reader><aside><small>03 &nbsp; / &nbsp; Reading room</small><h2>Iraq’s oil income</h2><p>In 1980, Iraq earned about $26 billion from oil. A year later it earned roughly $10 billion. I keep coming back to the gap between those figures. How much of it would a family have felt at the grocer’s?</p><p><a href="https://doi.org/10.1080/01436590120037036">Abbas Alnasrawi, 2001</a> &nbsp; · &nbsp; Historical estimates in nominal US dollars.</p><details><summary>My book</summary><p>In <i>How Power Destroys an Economy</i>, I follow the money from the oil ministry to the family budget. For the exhibition I’m working on a shorter, illustrated edition.</p></details><details><summary>A conversation about prices in Iraq</summary><p>I’d like to sit down with an Iraqi economist and someone who did the family shopping. I’d start with a bag of rice. How much did it cost, and how much of a day’s pay went on it?</p></details></aside></section><footer id=contact><span>Leath Al Obaidi &nbsp; / &nbsp; Economist and artist</span><a href="mailto:alobaidi.leath@gmail.com">Email me about the prints ↗</a></footer><dialog><button onclick="this.parentNode.close()">Close ×</button><img alt="Enlarged artwork"></dialog>
@@ -362,11 +362,11 @@ document.addEventListener('pointermove',e=>{if(live&&!box.open){t=e.clientX/inne
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.open)stop()});
 })();
 ;(()=>{
-const refs=[],iraq=["/projects/currency-of-ruin/studies/first/01-front.webp", "/projects/currency-of-ruin/studies/first/01-back.webp"],anfal='/projects/currency-of-ruin/media9d84b28fda.webp',montage=document.querySelector('#archive figure img').src;
+const refs=["/art/currency-of-ruin/0.jpg","/art/currency-of-ruin/2.jpg","/art/currency-of-ruin/4.jpg","/projects/currency-of-ruin/notes/04-f.webp","/projects/currency-of-ruin/notes/05-f.webp","/projects/currency-of-ruin/notes/06-f.webp","/projects/currency-of-ruin/notes/07-f.webp","/art/currency-of-ruin/6.jpg","/projects/currency-of-ruin/notes/09-f.webp","/projects/currency-of-ruin/notes/10-f.webp","/projects/currency-of-ruin/notes/11-f.webp"],iraq=[refs[0],"/art/currency-of-ruin/1.jpg"],anfal='/projects/currency-of-ruin/media9d84b28fda.webp',montage=document.querySelector('#archive figure img').src;
 const names=['Iraq · Saddam Hussein','North Korea · Kim Il Sung','China · Mao Zedong','Germany · Adolf Hitler','Soviet Union · Joseph Stalin','Libya · Muammar Gaddafi','Zimbabwe · Robert Mugabe','Cambodia · Pol Pot','Yugoslavia · Slobodan Milošević','Romania · Nicolae Ceaușescu','Venezuela · Hugo Chávez'];
 const years=['100 dinars · 2002','100 won · 1992','10 yuan · 1965','100 Reichsmark · 1935','100 roubles · 1947','10 dinars · 1980','100 trillion dollars · 2008','No circulating note · 1975','500 billion dinara · 1993','100 lei · 1966','100 bolívares · 2007'];
 const cuts=[[7,6,512,204],[532,3,493,207],[1044,3,478,207],[13,274,505,204],[538,274,485,204],[1045,274,473,204],[12,539,504,187],[538,539,485,187],[1048,539,470,187],[14,787,502,168],[540,787,479,168]];
-const bar='<div class="switches"><button>First study</button><button>UV light</button><button>Artwork</button></div>';
+const bar='<div class="switches"><button>Original</button><button>UV light</button><button>Artwork</button></div>';
 function wire(el,controls){
 el.classList.add('specimen');el.tabIndex=0;el.setAttribute('aria-label','Move the UV light with the pointer or arrow keys');
 let xx=50,yy=50;
@@ -375,31 +375,28 @@ function sweep(e){let r=el.getBoundingClientRect();set(100*(e.clientX-r.left)/r.
 el.addEventListener('pointermove',sweep);el.addEventListener('pointerdown',sweep);el.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();set(xx+(e.key==='ArrowRight'?5:e.key==='ArrowLeft'?-5:0),yy+(e.key==='ArrowDown'?5:e.key==='ArrowUp'?-5:0))}};
 const keys=controls.querySelectorAll('button');
 keys.forEach((b,j)=>b.onclick=()=>{el.classList.toggle('full',j===2);modes[j===1?2:0].click();if(j===2)el.classList.add('full');dim()});
-el.addEventListener('click',e=>{e.stopPropagation();if(document.body.dataset.view!=='uv')el.classList.toggle('full')});
+el.addEventListener('click',e=>e.stopPropagation());
 }
 modes.forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.specimen').forEach(e=>e.classList.remove('full'))));
 plate.onpointerleave=null;plate.style.transform='none';
 plate.replaceChildren();plate.insertAdjacentHTML('afterend',bar);
 wire(plate,plate.nextElementSibling);
-function pair(el,original,art,title){el.innerHTML='<img class="under" alt="Iraqi banknote study" src="'+original+'"><div class="vision"><img class="artwork" alt="'+title+'" src="'+art+'"></div>'}
+function pair(el,original,art,title){el.innerHTML='<img class="under" alt="Original Iraqi 100 dinar note" src="'+original+'"><div class="vision"><img class="artwork" alt="'+title+'" src="'+art+'"></div>'}
 pair(plate,iraq[0],pics[0],'Iraq · Study II');
 light.hidden=true;light.style.display='none';hint.textContent='Move the UV light across the 2002 Iraqi note to reveal the city behind the portrait.';
 document.querySelector('.legend small').textContent='Iraq  /  100 dinars  /  Study II';
 const world=document.createElement('div');world.id='world';document.querySelector('#archive').prepend(world);
-world.innerHTML='<small>International studies · 01 to 11</small><h3>Eleven countries</h3><select aria-label="Choose a country">'+names.map((n,j)=>'<option>'+String(j+1).padStart(2,'0')+' / '+n+'</option>').join('')+'</select><div class="specimen"></div>'+bar+'<p class="credit"></p><small>These are artists’ studies. See the archive for historical notes.</small><div class="switches"><button>← Previous</button><button>Next →</button></div>';
+world.innerHTML='<small>International studies · 01 to 11</small><h3>Eleven countries</h3><select aria-label="Choose a country">'+names.map((n,j)=>'<option>'+String(j+1).padStart(2,'0')+' / '+n+'</option>').join('')+'</select><div class="specimen"></div>'+bar+'<p class="credit"></p><small>The original shows the issued note. UV reveals the artwork.</small><div class="switches"><button>← Previous</button><button>Next →</button></div>';
 let choose=world.querySelector('select'),stage=world.querySelector('.specimen'),credit=world.querySelector('.credit');wire(stage,stage.nextElementSibling);
 function change(j){
-choose.selectedIndex=j;stage.classList.remove('full');const [x,y,w,h]=cuts[j],ref=j===7?null:['/projects/currency-of-ruin/studies/first/'+String(j+1).padStart(2,'0')+'-front.webp','/projects/currency-of-ruin/#archive'];
-stage.dataset.j=j;stage.style.aspectRatio=w+'/'+h;
-stage.innerHTML='<div class="empty">Cambodia · Money abolished in 1975</div><div class="vision"><div class="artwork" role="img"></div></div>';
-const pic=stage.querySelector('.artwork');pic.setAttribute('aria-label',names[j]+' · fictional study');Object.assign(pic.style,{backgroundImage:'url('+montage+')',backgroundSize:153600/w+'% '+102400/h+'%',backgroundPosition:100*x/(1536-w)+'% '+100*y/(1024-h)+'%'});
+choose.selectedIndex=j;stage.classList.remove('full');
+const number=String(j+1).padStart(2,'0');
+pair(stage,refs[j],j===0?pics[0]:'/projects/currency-of-ruin/studies/revised/'+number+'-front.webp',names[j]+' · artwork');
+const img=stage.querySelector('.under');img.alt=names[j].split(' · ')[0]+' · original '+years[j];
+img.onload=()=>stage.style.aspectRatio=img.naturalWidth+'/'+img.naturalHeight;
+if(img.complete&&img.naturalWidth)img.onload();
 credit.textContent=years[j]+' · ';
-if(ref){
-const img=new Image();img.className='under';img.referrerPolicy='no-referrer';img.alt=years[j];stage.firstChild.textContent='Loading study…';
-img.onerror=()=>{img.remove();stage.firstChild.textContent='Reference unavailable here. Open the source below or select Artwork.'};
-img.onload=()=>stage.firstChild.textContent='';stage.insertBefore(img,stage.lastChild);img.src=ref[0];
-let a=document.createElement('a');a.href=ref[1];a.textContent='See the reference notes and credits ↗';credit.append(a)
-}else credit.append('A deliberate blank. The portrait under UV is an invented note.');
+const a=document.createElement('a');a.href='/art/currency-of-ruin/#note'+number;a.textContent='Both sides and scan credits ↗';credit.append(a)
 }
 choose.onchange=()=>change(choose.selectedIndex);world.lastChild.firstChild.onclick=()=>change((choose.selectedIndex+10)%11);world.lastChild.lastChild.onclick=()=>change((choose.selectedIndex+1)%11);change(0);
 let river=document.createElement('div');river.id='river';document.querySelector('#archive').append(river);
@@ -409,7 +406,7 @@ rev.nextElementSibling.nextElementSibling.querySelectorAll('button').forEach((b,
 document.body.insertAdjacentHTML('beforeend','<div aria-hidden="true" id="strata"></div>');
 parts.forEach(p=>p.insertAdjacentHTML('beforeend','<div aria-hidden="true" class="inlay"></div>'));
 const reel=document.createElement('div');reel.id='reel';
-reel.innerHTML='<div class="pin"><small>Baghdad &nbsp; / &nbsp; 100 dinars</small><h2>The portrait and the street</h2><div class="turn"><div class="face"><img alt="First Iraqi study"><img alt="Portrait merging with the city"></div><img class="back" alt="Baghdad street artwork"></div><p aria-live="polite"></p><div class="gauge"></div><a href="#works">Skip to collection ↓</a></div>';
+reel.innerHTML='<div class="pin"><small>Baghdad &nbsp; / &nbsp; 100 dinars</small><h2>The portrait and the street</h2><div class="turn"><div class="face"><img alt="Original Iraqi banknote"><img alt="Portrait merging with the city"></div><img class="back" alt="Baghdad street artwork"></div><p aria-live="polite"></p><div class="gauge"></div><a href="#works">Skip to collection ↓</a></div>';
 document.querySelector('#works').before(reel);
 const frames=reel.querySelectorAll('img');[iraq[0],pics[0],pics[2]].forEach((src,j)=>frames[j].src=src);
 const pin=reel.firstChild,caption=pin.querySelector('p'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
@@ -421,10 +418,10 @@ frames[1].style.clipPath='inset(0 '+(100-100*clamp((p-.06)/.36))+'% 0 0)';
 pin.querySelector('.turn').style.transform='rotateY('+180*flip+'deg)';
 pin.style.setProperty('--progress',p);
 const step=reduce.matches?3:p<.23?0:flip<.5?1:2;
-if(last!==step){caption.textContent=['Scroll to bring Baghdad into view.','The skyline enters the portrait.','On the reverse, people walk past the damaged buildings.','The first study, the portrait and the street.'][step];last=step}
+if(last!==step){caption.textContent=['Scroll to bring Baghdad into view.','The skyline enters the portrait.','On the reverse, people walk past the damaged buildings.','The original note, the portrait and the street.'][step];last=step}
 }
 addEventListener('scroll',scrub,{passive:true});addEventListener('resize',scrub);reduce.addEventListener('change',scrub);scrub();
-modes[2].click();dim();
+modes[0].click();dim();
 })();
 </script><script>
 (()=>{
@@ -434,9 +431,9 @@ if(!bar?.matches('.switches'))return;
 const mode=el.classList.contains('full')?2:document.body.dataset.view==='uv'?1:0;
 bar.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
 if(el.matches('.plate'))document.querySelector('header .hint').textContent=[
-'The first Iraqi study. Select UV light to uncover Baghdad.',
+'Original Iraqi 100 dinar note, 2002. Select UV light and move across the portrait.',
 matchMedia('(pointer:coarse)').matches?'Slide a finger across the portrait to reveal Baghdad.':'Move the light across the portrait and into the margins. You can also select the note and use the arrow keys.',
-'Study II. Baghdad runs through the portrait.'
+'Baghdad runs through the portrait.'
 ][mode]
 });
 const observer=new MutationObserver(sync);
