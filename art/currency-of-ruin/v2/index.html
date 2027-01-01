@@ -1,0 +1,550 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Currency of Ruin V2 · Leath Al Obaidi</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f1e6;color:#163e38;font:18px/1.48 Georgia}h1,h2,p{margin:0}h1,h2{font-weight:400;line-height:1;letter-spacing:-.045em}h1{font-size:8vw}h2{font-size:4.5vw}small,nav,button,footer{font:12px/1.5 monospace;text-transform:uppercase;letter-spacing:.09em}a{color:inherit}img{display:block;width:100%}small{color:#98452e}p{margin-top:1em}
+html{scroll-behavior:smooth}body{margin:auto;max-width:1700px}nav,header,section,footer{padding:28px 6vw}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{border-bottom:1px solid}nav a{text-decoration:none}header{text-align:center;padding-top:4vw}h1{margin:12px 0 22px;font-size:clamp(45px,9vw,148px)}header img{width:84%;margin:auto;box-shadow:0 14px 27px #33271030}header p{font-style:italic}section{padding-block:6vw;border-top:1px solid #163e3866}article{display:grid;grid-template-columns:1fr 1.65fr;gap:5vw;align-items:center}h2{font-size:clamp(36px,4.3vw,78px);margin-top:12px}button{background:transparent;color:inherit;padding:9px 14px;border:1px solid;cursor:pointer}button:hover,button[aria-pressed=true]{background:#b95733;color:white}figure{margin:0}figcaption{margin:18px 0;font:13px monospace}#works,footer{background:#103c36;color:#faf3db}#works small{color:#ffc79b}img{cursor:zoom-in}dialog{border:0;padding:0;background:#102f29;width:96vw;max-width:none;color:white}dialog img{object-fit:contain;max-height:82vh;cursor:zoom-out}dialog::backdrop{background:#041a16e8}.grid{display:grid;grid-template-columns:repeat(4,1fr)}.grid img{aspect-ratio:16/7}aside{max-width:710px;margin:auto}details{padding:16px 0;border-bottom:1px solid}summary{cursor:pointer}footer{padding-block:50px} @media(max-width:740px){article{display:block}figure{margin-top:24px}header img{width:100%}nav,footer{font-size:10px}section{padding-block:40px}body{font-size:17px}nav a:first-child{width:100%}}
+
+body{background:#f4f0e6;color:#172f44}nav{margin:0 5%;padding:20px 0;font:13px monospace}nav a:first-child{margin-right:auto;font:bold 17px Georgia;letter-spacing:0;text-transform:none}nav a:hover,.legend a:hover{color:#9e3926}header{isolation:isolate;position:relative;padding:3vw 0 2.5vw;overflow:hidden}#engraving{position:absolute;inset:0;z-index:-1;opacity:.38}#engraving svg{position:absolute;top:19%;width:57%;left:-33%}#engraving svg+svg{left:auto;right:-33%}h1{font:normal clamp(46px,8.6vw,150px)/1 'Times New Roman',serif;letter-spacing:-.067em;margin:10px auto 2.3vw}header small{color:#853d2b}.plate,.legend{width:min(72vw,106vh,1060px);margin:auto}.plate{perspective:1100px}header img{width:100%;transition:transform .38s;box-shadow:0 18px 32px #15263732;animation:enter 1s ease-out}.legend{display:flex;align-items:center;justify-content:space-between;margin-top:24px}.legend a{font:italic 18px Georgia;text-underline-offset:6px}#works,footer{background:#142f47}#display{animation:enter .5s}button{border:0;border-bottom:1px solid;padding:9px 5px}footer{padding:70px 6vw}footer a{font:italic 28px Georgia;text-transform:none;letter-spacing:0}@keyframes enter{from{opacity:0;transform:translateY(18px)}}@media(max-width:740px){nav{justify-content:space-between;font-size:11px;gap:10px}header{padding:52px 0 40px}.plate,.legend{width:90%}h1{font-size:12vw;margin:20px 0 35px}.legend a{font-size:15px}.legend small,header small{font-size:10px}#engraving svg{top:36%}footer a{font-size:22px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--edge:clamp(10px,3vw,54px);--x:50vw;--y:35vh;--angle:115deg}
+body{padding:var(--edge);padding-block:14px;background:#f6f1e4}
+nav{margin:0 3%}
+header,section,footer{position:relative;isolation:isolate;overflow:hidden}
+section,footer{border-top:5px double}
+.paper,.rail,.glint,.ghost,.seal,.thread,.ruling{position:absolute;pointer-events:none}
+.paper,.glint{position:fixed;inset:0;z-index:6}
+.paper{opacity:.115;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 190 190' width='190' height='190' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.65 .28' numOctaves='3'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.9' d='M0 0H190V190H0z'/%3E%3C/svg%3E")}
+.glint{background:radial-gradient(circle at var(--x) var(--y),#fff9dd30,transparent 175px);mix-blend-mode:screen}
+.rail{position:fixed;top:0;bottom:0;width:var(--edge);left:0;z-index:5;border-inline:4px double #36516b;background:#eee7d6;overflow:hidden;color:#274b66}
+.rail.right{left:auto;right:0;transform:rotate(180deg)}
+.rail svg{width:100%;height:100%}
+.rail span{position:absolute;writing-mode:vertical-rl;left:50%;transform:translateX(-50%);top:0;background:#f7f0ddcc;font:7px monospace;letter-spacing:2px;white-space:nowrap}
+.seal{width:clamp(42px,8vw,140px);aspect-ratio:1;top:1vw;left:1vw;display:grid;place-items:center;color:#284d6c;font:italic 2.5vw Georgia}
+.seal svg{position:absolute;inset:0;width:100%;height:100%}
+.seal.end{left:auto;right:1vw;top:auto;bottom:1vw}
+#works .seal,footer .seal{color:#dfc58a}
+.ruling{inset:0;z-index:-2;opacity:.15;background:repeating-radial-gradient(ellipse 74% 130% at 80% 105%,transparent 0 4px,currentColor 4.5px,transparent 5px);mask-image:linear-gradient(90deg,#000,transparent 38%,transparent 65%,#000)}
+h1,h2{text-shadow:0 1px #fff8,1px 2px #17395735}
+h1:hover,.foil{background:linear-gradient(var(--angle),#132f48 24%,#347977,#a37e37,#683c49,#153652 77%);background-clip:text;color:transparent;text-shadow:none}
+.plate{position:relative;transition:transform .22s ease-out;transform-style:preserve-3d}
+.ghost,.thread{inset:0;opacity:0;transition:opacity .35s}
+.ghost{background-size:100% 100%;transform:scaleX(-1);filter:grayscale(1) contrast(1.5);mix-blend-mode:multiply}
+.thread{left:11%;width:1.45%;background:repeating-linear-gradient(165deg,#827547,#fff2ba 6px,#81bfb6 14px,#645780 22px,#b0ad80 32px);mask-image:repeating-linear-gradient(black 0 10%,transparent 10% 18%);opacity:.48;background-position:0 var(--y)}
+.plate:hover .thread{opacity:.92}
+.plate:hover .ghost{opacity:.26;mask-image:radial-gradient(circle at var(--u) var(--v),black,transparent 27%)}
+.lit .plate .ghost{opacity:.42;mask-image:none}
+.lit .plate img{opacity:.61}
+.lit .plate{background:#fffce3;box-shadow:0 0 42px #ffdc88}
+#light{display:block;margin:16px auto 0;letter-spacing:.16em}
+.serial{display:block;font:12px monospace;letter-spacing:.24em;color:#963e32;margin:20px 0 0}
+#works .serial,footer .serial{color:#eac28a}
+#works .seal, #archive .seal,footer .seal{width:5vw;font-size:1.6vw;top:0;left:0}
+#works .seal.end,#archive .seal.end,footer .seal.end{top:auto;left:auto;bottom:0;right:0}
+#reader .seal{width:9%;font-size:3vw}
+#reader aside{max-width:min(710px,76%)}
+@media(max-width:740px){.rail{border-width:1px}.rail span{display:none}header .seal{top:4px;font-size:14px}header .seal.end{top:auto;bottom:4px}#reader aside{max-width:100%}#reader .seal{width:28px;font-size:10px}#light{font-size:10px}.legend{gap:8px}.serial{font-size:10px}nav{padding:12px 0}}
+
+body{background:#f5efdf}
+#works,footer{background:transparent;color:#172f44}
+#works small,#works .serial,footer .serial{color:#873b29}
+#works .seal,footer .seal{color:#284d6c}
+section,footer{border:0;border-top:1px solid #34576a77;box-shadow:inset 0 4px #f5efdf,inset 0 5px #34576a55}
+header,section,footer{background:linear-gradient(90deg,#95b6ab26,transparent 20%,transparent 80%,#98abd229)}
+#lamp{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden;mix-blend-mode:multiply;opacity:0;transition:opacity .35s;mask-image:radial-gradient(circle var(--size) at var(--lx) var(--ly),black 0%,#000e 36%,transparent 100%);--size:clamp(138px,18vw,270px)}
+#lamp.on{opacity:.84}.lit #lamp.on{--size:clamp(180px,25vw,390px)}
+#lamp div{position:absolute;inset:0;background-repeat:repeat}
+#lamp .city{filter:grayscale(1) sepia(.55);opacity:.29;background-size:620px 270px;mask-image:repeating-linear-gradient(0deg,black 0 1px,transparent 1px 3px)}
+#lamp .ink{background-size:620px 270px}
+#lamp .shine{background:radial-gradient(circle var(--size) at var(--lx) var(--ly),#ffeead44,transparent)}
+.glint{display:none}
+#light{color:#163e50;border:1px solid #476572;padding:10px 18px;border-radius:40px}
+#light:hover,#light[aria-pressed=true]{background:#163e50;color:#fffae7}
+.hint{font:italic 16px Georgia;margin-top:12px;color:#4b5356}
+#display img,article>figure>img{box-shadow:0 12px 26px #483a2025}
+.grid img{box-shadow:none!important}
+@media(max-width:740px){.hint{font-size:14px}.legend{margin-top:16px}#works .row{gap:5px}}
+@media print{#lamp,.paper,.rail{display:none}}
+#modes{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);display:flex;background:#132f43;color:#fff7db;z-index:22;box-shadow:0 3px 15px #17283344;border:3px double #c8ad78;white-space:nowrap}
+#modes button{font-size:11px;padding:9px 14px;border:none}#modes button[aria-pressed=true]{background:#ead9af;color:#162f40}
+#contact{padding-bottom:120px}
+.mark{position:absolute;inset:0;pointer-events:none;z-index:8;opacity:.045;overflow:hidden}
+.mark svg{width:100%;height:100%;display:block}
+.mark:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,#153647 0 3px,transparent 3px 8px);clip-path:polygon(0 0,6% 0,0 65px,0 0,100% 0,94% 0,100% 65px,100% 0,100% 100%,94% 100%,100% calc(100% - 65px),100% 100%,0 100%,6% 100%,0 calc(100% - 65px),0 100%)}
+#lamp{mix-blend-mode:normal;transition:opacity .18s}
+#lamp .mark{opacity:.57}
+#lamp .mark:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(80deg,#eccf8230,transparent 3px)}
+#lamp .mark{background:#fff6c625}
+#lamp .fibres,.fibres{display:none}
+[data-view=uv] #lamp{background:#0c1036ed}
+[data-view=uv] #lamp .fibres{display:block}
+[data-view=uv] #lamp .motif{opacity:.2;filter:brightness(.2)}
+[data-view=uv] #lamp .mark{opacity:1;background:none}
+[data-view=relief] #lamp .motif{filter:grayscale(1) drop-shadow(2px 2px 0 white) drop-shadow(-2px -2px 1px #342a1a)}
+[data-view=paper] #lamp{display:none}
+#trace{position:fixed;z-index:16;pointer-events:none;bottom:63px;left:50%;transform:translateX(-50%);width:min(570px,86vw);text-align:center;background:#fcf6e7fa;padding:11px 16px;border:1px solid #876841;box-shadow:0 5px 22px #192b4030;font:16px/1.35 Georgia;opacity:0;transition:opacity .18s}
+#trace b{display:block;color:#873b29;font:11px monospace;text-transform:uppercase;letter-spacing:.14em;margin-bottom:4px}
+#trace.active{opacity:1}
+#history{margin:0 auto;max-width:780px;padding:56px 30px;overflow:hidden}
+#history a{text-decoration:underline}
+@media(max-width:600px){#modes button{padding:10px 8px;font-size:10px}#trace{font-size:14px}}
+
+.cut{position:absolute;left:50%;top:50%;width:min(84vw,740px);aspect-ratio:1;transform:translate(-50%,-50%);background-image:url(/projects/currency-of-ruin/mediaffe718c67d.webp);background-size:200% 300%;background-position:var(--pos);mask-image:radial-gradient(ellipse closest-side,#000 57%,transparent 99%);mix-blend-mode:multiply}
+.mark{mix-blend-mode:multiply}
+#lamp .mark{mix-blend-mode:normal;opacity:1;background:radial-gradient(circle var(--size) at var(--lx) calc(var(--ly) - var(--offset)),#fff7e4 0%,#fff8e9e8 54%,transparent 100%)}
+#lamp .cut{width:clamp(325px,38vw,560px);left:var(--centre,50%);top:50%;opacity:.94}
+#lamp .mark svg{opacity:.32}
+[data-view=uv] #lamp .cut{filter:invert(1) sepia(1) hue-rotate(125deg);mix-blend-mode:screen;opacity:.57}
+[data-view=uv] #lamp .mark{background:none}
+[data-view=uv] #lamp .mark svg{opacity:1}
+[data-view=relief] #lamp .cut{filter:grayscale(1) contrast(1.3) drop-shadow(1px 1px white)}
+#lamp.on{opacity:1}
+#lamp{--size:clamp(170px,22vw,335px)}
+.proof{width:min(92vw,720px);background:#f9f3e5;color:#162f40;padding:20px;border:5px double;max-height:90vh;text-align:center}
+.proof .cut{position:relative;top:auto;left:auto;transform:none;width:min(100%,55vh);margin:auto}
+.proof p{font:17px/1.4 Georgia;margin:10px auto;max-width:510px}
+.proof h2{font-size:34px}
+.proof button{margin:0 7px}
+.proof button:disabled{opacity:.4}
+#trace{font-size:15px}
+@media(max-width:500px){#modes button{font-size:9px;padding:11px 6px}.proof button{font-size:10px}}
+
+#cabinet{width:min(94vw,690px);padding:clamp(12px,3vw,28px);max-height:93dvh;overflow:auto;background:#f7f1df;color:#16364c;border:4px double}
+#cabinet .bar{display:flex;justify-content:space-between;align-items:center;font:12px monospace;gap:6px}
+#cabinet h2{font-size:clamp(28px,5vw,48px);margin:6px 0 16px}
+#cabinet select,#cabinet input{width:100%;accent-color:#883620}
+#cabinet select{padding:9px;font:16px Georgia;color:inherit;background:transparent}
+#cabinet p{font:15px/1.35 Georgia;margin:9px 0}
+#cabinet .sample{position:relative;overflow:hidden;cursor:ew-resize;background:#eee5cb;margin-top:10px}
+.sample canvas{position:relative;width:100%;display:block}
+.sample .cut{width:48%}
+#extra{position:absolute;left:var(--lx);top:var(--ly);transform:translate(-50%,-50%);width:min(85vw,520px);background:#f7efd8bf;pointer-events:none}
+#modes button{padding-inline:10px}
+@media(max-width:560px){#modes button{padding-inline:4px;font-size:9px;letter-spacing:0}#cabinet .bar{font-size:10px}}
+.specimen{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:2.29;background:#e9dfc9;box-shadow:0 12px 24px #1e29382b;cursor:crosshair;--cx:50%;--cy:50%;--radius:clamp(84px,13vw,205px)}
+.specimen img,.specimen .vision,.under,.artwork{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:crosshair;margin:0;animation:none;box-shadow:none}
+.vision{background:#132346;opacity:0;pointer-events:none;mask-image:radial-gradient(circle var(--radius) at var(--cx) var(--cy),black 0 73%,#000b 88%,transparent 100%);transition:opacity .25s}
+[data-view=uv] .specimen .vision,.specimen.full .vision{opacity:1}
+[data-view=uv] .specimen:not(.full) .under{filter:grayscale(.55) brightness(.67) sepia(.18) hue-rotate(177deg)}
+.specimen.full .vision{mask-image:none}
+[data-view=uv] .vision:not(.full){box-shadow:inset 0 0 30px #7566ff}
+.specimen:not(.full) .artwork{filter:saturate(1.28) contrast(1.09)}
+.specimen.full .artwork{filter:none}
+#world,#river{position:relative;z-index:3;text-align:center;margin:5vw auto 0;max-width:1060px}
+#world h3,#river h3{font:normal clamp(32px,5vw,70px)/1 Georgia;letter-spacing:-.05em;margin:24px 0}
+#world select{width:min(100%,470px);padding:12px;background:#f7f0db;color:#17374c;font:17px Georgia;border:1px solid #8d8776}
+#world .specimen{margin:25px auto 0;max-width:900px}
+.switches{display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin:14px auto}
+#world p,#river p{max-width:650px;margin:16px auto;font-size:17px}
+#river video{width:100%;max-height:68vh;background:#112f38}
+#river .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px auto}
+#river .pair img{height:100%;object-fit:contain}
+.empty{display:grid;place-items:center;height:100%;padding:5%;font:italic clamp(15px,2vw,26px) Georgia}
+#strata{position:fixed;inset:0;pointer-events:none;z-index:7;mix-blend-mode:multiply;opacity:.23;background:repeating-radial-gradient(ellipse at var(--x) var(--y),transparent 0 6px,#36687a44 6.5px,transparent 7px);mask-image:linear-gradient(90deg,black,transparent 19%,transparent 81%,black)}
+#archive .mark,#lamp .mark:nth-child(3){display:none}
+#archive{background:linear-gradient(95deg,#d2dccb77,transparent 40%,#d3c2ad44)}
+.inlay{position:absolute;right:1%;top:16%;height:68%;width:10px;background:repeating-linear-gradient(var(--angle),#547b91,#ffde86 13px,#95ddbb 28px,#aa7192 45px);mask-image:repeating-linear-gradient(black 0 38px,transparent 38px 70px);pointer-events:none}
+[data-view=uv] .rail{background:#171842;color:#9dfdec}
+[data-view=uv] .seal{color:#6938a6}
+[data-view=uv] .inlay{background:#55fed4;box-shadow:0 0 12px #64f5fe}
+#archive article{margin-bottom:35px}
+@media(max-width:600px){#archive{padding-inline:4vw}.switches{gap:8px}.switches button{font-size:10px}.specimen{--radius:65px}}
+body{position:relative}
+#wall{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(24,1fr);overflow:hidden;opacity:.105;pointer-events:none;z-index:-1;mask-image:linear-gradient(90deg,black,transparent 39%,transparent 61%,black)}
+#wall canvas{width:100%;height:100%;min-height:0;min-width:0}
+#wall canvas:nth-child(3n+2){transform:translateX(-30%);opacity:.38}
+#wall canvas:nth-child(even){transform:rotate(180deg)}
+#archive .mark{display:block}
+[data-view=uv] #wall{opacity:.18}
+#world .specimen .under{object-fit:cover}
+#world .specimen[data-j="3"] .under,#world .specimen[data-j="4"] .under,#world .specimen[data-j="10"] .under{height:200%;object-fit:fill}
+#world .specimen[data-j="1"] .under,#world .specimen[data-j="2"] .under,#world .specimen[data-j="8"] .under{transform:scale(1.72);object-fit:contain}
+#world .specimen[data-j="5"] .under,#world .specimen[data-j="9"] .under{object-fit:fill}
+#world .specimen[data-j="6"] .under{object-fit:contain}
+#world{margin-bottom:65px}
+#world .specimen{background:#e5ddc9}
+#world .specimen[data-j="1"] .under,#world .specimen[data-j="2"] .under,#world .specimen[data-j="8"] .under{object-fit:fill;transform:scale(1.65,1.78)}
+#reel{height:280svh;background:radial-gradient(ellipse,#234651,#0a2032);color:#f8efdc;position:relative;z-index:4}
+.pin{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;perspective:1400px;padding:15px 4vw 70px}
+.pin small{color:#e5c491}.pin h2{font-size:clamp(29px,4vw,72px)}
+.turn{width:min(80vw,110svh,1080px);aspect-ratio:2.29;position:relative;transform-style:preserve-3d;margin:4vh auto 0;box-shadow:0 22px 44px #0005}
+.turn img,.face{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;pointer-events:none}
+.turn .back{transform:rotateY(180deg)}
+.pin p{font-style:italic;min-height:3em}.gauge{width:180px;background:#ffffff33;height:2px;margin:8px auto 16px}.gauge:after{content:'';display:block;background:#ffdb94;height:100%;transform-origin:left;transform:scaleX(var(--progress))}
+.pin a{font:12px monospace;color:#e5c491}.watching #lamp,.watching #trace{display:none}
+@media(prefers-reduced-motion:reduce),(max-height:460px){#reel,.pin,.turn,.turn img,.face{position:relative;height:auto;transform:none!important;clip-path:none!important;aspect-ratio:auto}.turn img{margin-bottom:20px}.gauge{display:none}.pin{padding-top:50px}}
+header .hint{padding-inline:7%}#lamp .mark{contain:paint}#lamp .mark:after{display:none}.plate.specimen{touch-action:pan-y}.watching #strata{display:none} 
+header{padding:clamp(22px,3.2vh,50px) 0 90px}
+header h1{font-size:clamp(39px,min(9.8vw,11vh),154px);margin:8px auto 15px;letter-spacing:-.055em}
+header h1 i{font-weight:400;font-size:.73em;color:#853d2b}
+.issue{display:flex;justify-content:center;align-items:center;gap:14px;font:12px monospace;letter-spacing:.16em;margin:0 auto 20px;color:#78402e}
+.issue:before,.issue:after{content:'';width:8vw;border-block:1px solid #936c48;height:2px}
+header .plate,header .legend{width:min(79vw,102vh,1080px)}
+header .plate{outline:3px double #87582d;outline-offset:4px}
+.switches:has([aria-pressed]){display:inline-flex;gap:0;border:1px solid #385366;background:#f7f2e6;margin:22px auto 0}
+.switches button[aria-pressed]{min-height:44px;padding:8px clamp(10px,2vw,30px);border:0;border-radius:0;color:#172f44;background:none;transition:background .16s,color .16s}
+.switches button[aria-pressed=true]{background:#173449;color:#fff9e6}
+.switches button:nth-child(2)[aria-pressed=true]{background:#533c72}
+header .hint{font:italic 17px/1.35 Georgia;color:#263e49;margin-top:11px}
+header .legend{border-top:1px solid #94774780;padding-top:12px;margin-top:14px}
+#modes{bottom:max(10px,env(safe-area-inset-bottom));max-width:96vw}
+#modes button{min-height:44px}
+body :is(button,a,select,.specimen):focus-visible{outline:3px solid #b74822;outline-offset:3px;box-shadow:0 0 0 3px ivory}
+footer{padding-bottom:105px}
+@media(max-width:740px){
+nav{gap:4px;justify-content:space-evenly;letter-spacing:0;font-size:10px}
+nav a{padding:9px 0}nav a:first-child{text-align:center}
+header{padding-top:38px}header h1{font-size:12vw;margin:14px auto 20px}
+header .plate,header .legend{width:88vw}.issue{font-size:10px;gap:6px}
+header .hint{font-size:16px}#modes{width:95vw}#modes button{flex:auto;padding-inline:2px;letter-spacing:0;font-size:clamp(8px,2.6vw,11px)}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#world .specimen img.under{transform:none!important;height:100%!important;object-fit:contain!important}</style><style>.editions{display:flex;align-items:center;justify-content:center;position:relative;z-index:24;background:#142f43;color:#fff8df;border-bottom:3px double #b8a57e;gap:clamp(2px,1vw,18px);padding:5px 0}.editions a{font:clamp(10px,1.1vw,13px)/1.4 monospace;text-decoration:none;text-transform:uppercase;letter-spacing:.045em;padding:12px clamp(6px,1.3vw,20px);color:inherit}.editions a[aria-current],.editions a:hover,.editions a:focus-visible{background:#eadab6;color:#152f43}</style><div class="editions" role="navigation" aria-label="Site versions"><a href="/art/currency-of-ruin/">12 notes</a><a href="/art/currency-of-ruin/previous/">Previous version</a><a href="/art/currency-of-ruin/v2/" aria-current="page">V2</a></div><nav><a href="/#art">◉ &nbsp; Leath Al Obaidi</a><a href="#works">Collection</a><a href="#archive">World studies</a><a href="#river">River</a><a href="#reader">Essays</a><a href="#contact">Contact</a></nav>
+<header><div id="engraving"></div><small>Leath Al Obaidi &nbsp; · &nbsp; London</small><h1>Currency <i>of</i> Ruin</h1><div class="issue">IRAQ &nbsp; / &nbsp; 100 DINARS &nbsp; / &nbsp; 2002</div><div class="plate"><img src="/projects/currency-of-ruin/mediac16c763ad2.webp" alt="Blue Iraqi study showing a portrait merging with the skyline"></div><div class="legend"><small>Study II &nbsp; / &nbsp; Baghdad</small><a href="#reel">Turn the note ↓</a></div></header>
+<section id=works><article><div><small>01 &nbsp; / &nbsp; Iraq</small><h2>Whose face appears on money?</h2><p>Whose life is missing? I kept the face that Iraqis saw on their money. Then I put the street where they spent it on the other side.</p><p>The first study evokes the bombing of Baghdad during the 2003 invasion. The second imagines people moving through the damaged city. Both are artistic interpretations, not photographs or issued notes.</p></div><figure><div id=display></div><figcaption id=caption aria-live=polite></figcaption><div class=row><button onclick="show(0)">Portrait</button><button onclick="show(1)">Study I</button><button onclick="show(2)">Reverse</button><button onclick="show(3)">Uncut sheet</button></div></figure></article></section>
+<section id=archive><article><div><small>02 &nbsp; / &nbsp; Sketchbook</small><h2>Power leaves a trace</h2><p>This early montage tests a question for the wider series. What happens when a ruler takes the place of the people and places printed on a country’s money?</p><p>These are exploratory compositions. Each country study needs its own historical review before exhibition.</p></div><figure><img src="/projects/currency-of-ruin/media7c321bc583.webp" alt="Early montage of banknote compositions"><figcaption>Working studies &nbsp; / &nbsp; Power Leaves a Trace</figcaption></figure></article></section>
+<section id=reader><aside><small>03 &nbsp; / &nbsp; Reading room</small><h2>What did the war cost?</h2><p>In 1980, Iraq earned about $26 billion from oil. A year later it earned roughly $10 billion. As the war with Iran demanded more resources, what could Iraq still afford to build, import or repair?</p><p><a href="https://doi.org/10.1080/01436590120037036">Abbas Alnasrawi, 2001</a> &nbsp; · &nbsp; Historical estimates in nominal US dollars.</p><details><summary>The proposed exhibition reader</summary><p>A short illustrated companion to the longer manuscript, <i>How Power Destroys an Economy</i>. Each chapter pairs a note with a policy decision, its cost to households and the evidence behind the interpretation.</p></details><details><summary>Planned conversation &nbsp; / &nbsp; Iraq</summary><p>An economist and a contributor with lived experience will be invited to discuss one household purchase across three periods: war with Iran, sanctions in the 1990s and the invasion in 2003. What changed, and who made each decision?</p></details></aside></section><footer id=contact><span>Leath Al Obaidi &nbsp; / &nbsp; Economist and artist</span><a href="mailto:alobaidi.leath@gmail.com">Exhibition and partnership enquiries ↗</a></footer><dialog><button onclick="this.parentNode.close()">Close ×</button><img alt="Enlarged artwork"></dialog>
+<script>const pics=["/projects/currency-of-ruin/mediac16c763ad2.webp",'/projects/currency-of-ruin/media099d613f46.webp','/projects/currency-of-ruin/media1fcce65e79.webp'];function show(i){document.querySelector('#display').innerHTML=i===3?'<div class=grid>'+('<img alt="Repeated portrait" src="'+pics[0]+'">').repeat(32)+'</div>':'<img alt="Iraqi study '+(i?'reverse':'front')+'" src="'+pics[i]+'">';document.querySelector('#caption').textContent=['Study II / Portrait','Study I / War and ruin','Study II / Baghdad','Installation study / 32 impressions, 64 × 56 cm'][i];document.querySelectorAll('figure button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}show(1);let dlg=document.querySelector('dialog');document.addEventListener('click',e=>{if(e.target.tagName==='IMG'){if(dlg.open)dlg.close();else{dlg.querySelector('img').src=e.target.src;dlg.showModal()}}});let line='';for(let k=0;k<=2600;k++){let t=k*Math.PI/1300,r=173+22*Math.cos(36*t);line+=(k?'L':'M')+(210+r*Math.cos(t)).toFixed(2)+' '+(210+r*Math.sin(t)).toFixed(2)}let g='<svg viewBox="0 0 420 420" aria-hidden="true"><defs><path id="guilloche" d="'+line+'"/></defs><g fill="none" stroke="#466884" stroke-width=".32">'+Array.from({length:32},(_,j)=>'<use href="#guilloche" transform="translate(210 210) rotate('+j*.32+') scale('+(1-j*.012)+') translate(-210 -210)"/>').join('')+'</g></svg>';document.querySelector('#engraving').innerHTML=g+g.replaceAll('guilloche','rosette');let hero=document.querySelector('header img');if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){hero.onpointermove=e=>{let r=hero.getBoundingClientRect();hero.style.transform='rotateY('+((e.clientX-r.left)/r.width-.5)*5+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*4+'deg)'};hero.onpointerleave=()=>hero.style.transform=''};
+const plate=hero.parentElement,root=document.documentElement;
+hero.onpointermove=hero.onpointerleave=null;
+plate.insertAdjacentHTML('beforeend','<div class="ghost"></div><div class="thread"></div>');
+plate.querySelector('.ghost').style.backgroundImage='url('+pics[2]+')';
+let light=document.createElement('button');light.id='light';light.textContent='◐   Hold to light';light.setAttribute('aria-pressed','false');plate.after(light);
+light.onclick=()=>{let on=document.body.classList.toggle('lit');light.setAttribute('aria-pressed',on);light.textContent=on?'◑   Return to paper':'◐   Hold to light'};
+for(let j=0;j<2;j++){
+let rail=document.createElement('div');rail.className='rail '+(j?'right':'');rail.setAttribute('aria-hidden','true');
+rail.innerHTML='<svg viewBox="0 0 40 1000" preserveAspectRatio="none">'+Array.from({length:20},(_,i)=>'<path stroke="#31587a" stroke-width=".45" fill="none" d="M20 '+(-60+i*3)+('q38 15 0 30t0 30'.repeat(19))+'"/>').join('')+'</svg><span>'+('CURRENCY OF RUIN ✧ بغداد ✧ LEATH AL OBAIDI ✧ '.repeat(10))+'</span>';document.body.append(rail)}
+document.querySelectorAll('header,section,footer').forEach((el,i)=>{
+let stamp='<svg viewBox="-50 -50 100 100" fill="none" stroke="currentColor" stroke-width=".55">'+Array.from({length:44},(_,k)=>'<ellipse cy="-33" rx="7" ry="16" transform="rotate('+k*360/44+')"/>').join('')+'<circle r="20"/><circle r="22" stroke-dasharray="1 1"/><circle r="45"/></svg>';
+el.insertAdjacentHTML('beforeend','<div class="ruling" aria-hidden="true"></div><div class="seal" aria-hidden="true">'+stamp+'0'+(i+1)+'</div><div class="seal end" aria-hidden="true">'+stamp+['١','٢','٣','٤','٥'][i]+'</div>');
+let target=el.querySelector('article>div,aside')||el;
+if(i<4)target.insertAdjacentHTML('beforeend','<span class="serial">LAO ٠'+['١','٢','٣','٤'][i]+' · IQ 00000'+(i+1)+'</span>')});
+document.body.insertAdjacentHTML('beforeend','<div class="paper"></div><div class="glint"></div>');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.addEventListener('pointermove',e=>{
+root.style.setProperty('--x',e.clientX+'px');root.style.setProperty('--y',e.clientY+'px');root.style.setProperty('--angle',65+e.clientX/innerWidth*100+'deg');
+if(plate.contains(e.target)){let r=plate.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+plate.style.setProperty('--u',100*x+'%');plate.style.setProperty('--v',100*y+'%');plate.style.transform='perspective(1200px) rotateY('+((x-.5)*7)+'deg) rotateX('+((.5-y)*6)+'deg) translateZ(5px)'}});
+plate.onpointerleave=()=>plate.style.transform=''}
+
+
+const lamp=document.createElement('div');lamp.id='lamp';lamp.setAttribute('aria-hidden','true');document.body.append(lamp);
+const hint=document.createElement('div');hint.className='hint';hint.textContent='Move across the paper to uncover Iraq’s story. Touch or use the light controls.';light.after(hint);
+const chapters=[
+['Iraq  /  دجلة','The Tigris','Follow the river through Baghdad. Whose city appears behind the portrait?'],
+['1980 to 1981  /  النفط','Oil and war','As Iraq fought Iran, annual oil earnings fell from about $26 billion to $10 billion. What would that loss mean for a household?'],
+['1988  /  الأنفال','Anfal','Iraqi forces destroyed Kurdish villages during Anfal. Each empty doorway asks who could return.'],
+['March 1997  /  الغذاء','Food under sanctions','The first food shipments under the UN Oil for Food programme reached Iraq. Oil had left the country three months earlier to pay for supplies.'],
+['2003  /  بغداد','Baghdad','The US led invasion brought bombing to Baghdad. In the artwork, the skyline enters the portrait.'],
+['Afterwards  /  الذاكرة','What remains','Turn the note over in your mind. Which street, shop or family memory would you put on the other side?']];
+const sources=['','https://doi.org/10.1080/01436590120037036','https://www.hrw.org/report/2004/08/02/claims-conflict/reversing-ethnic-cleansing-northern-iraq','https://www.un.org/depts/oip/sector-food.html','',''];
+document.querySelector('footer').insertAdjacentHTML('beforebegin','<details id="history"><summary>Read all six watermarks and sources</summary>'+chapters.map(([date,title,copy],i)=>'<p><small>'+date+'</small><br><b>'+title+'</b> · '+copy+(sources[i]?' <a href="'+sources[i]+'">'+['','Alnasrawi','Human Rights Watch','United Nations'][i]+'</a>':'')+'</p>').join('')+'</details>');
+document.body.insertAdjacentHTML('beforeend','<div id="trace" aria-hidden="true"></div><div id="modes" role="group" aria-label="Examine the paper">'+['Paper','Through light','UV','Relief'].map((v,i)=>'<button data-mode="'+['paper','through','uv','relief'][i]+'">'+v+'</button>').join('')+'</div>');
+const trace=document.querySelector('#trace'),many=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+const book=document.querySelector('#history');
+book.insertAdjacentHTML('beforebegin','<section id="street"><aside><small>04 &nbsp; / &nbsp; Baghdad, 2003</small><h2>Look past the portrait.</h2><p>On the reverse, the street takes up the space usually reserved for the ruler. Follow the skyline with the light.</p><figure><img style="margin-top:28px" alt="Baghdad street, reverse study" src="'+pics[2]+'"></figure></aside></section>');
+document.querySelector('#street').append(book);
+document.querySelector('footer').insertAdjacentHTML('afterbegin','<div style="width:100%;padding:6vh 0 12vh"><small>05 &nbsp; / &nbsp; Memory</small><h2>What would you put<br>on the other side?</h2></div>');
+const parts=[...document.querySelectorAll('header,section,footer')];
+const artLayers=parts.map((section,i)=>{
+let mark=document.createElement('div');mark.className='mark';mark.setAttribute('aria-hidden','true');
+let svg='<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><defs><linearGradient id="tone'+i+'"><stop stop-color="#17384a"/><stop offset=".48" stop-color="#fffdf2"/><stop offset="1" stop-color="#875022"/></linearGradient></defs><g class="motif">';
+svg+=many(36,k=>'<path d="M0 '+(k*22+i*3)+' q100 '+(30+i*10)+' 200 0'+(' t200 0'.repeat(10))+'" fill="none" stroke="#16535a" stroke-width=".65"/>');
+svg+='<text x="50%" y="87%" text-anchor="middle" font-family="Georgia" font-size="32" letter-spacing="3" fill="#87502b">'+chapters[i][1]+'</text></g><g class="fibres">'+many(420,k=>'<path stroke="'+['#74ffd1','#ff9886','#bdacff'][k%3]+'" stroke-width="1.6" d="M'+((k*347+i*43)%1800)+' '+((k*k*13+71*k+i*61)%1103)+'l'+(k%13-6)+' 8"/>')+'<text x="50%" y="50%" text-anchor="middle" fill="#85ffdb" font-size="27">'+chapters[i][0]+'</text></g></svg>';
+mark.innerHTML=svg;section.style.position='relative';section.append(mark);let copy=mark.cloneNode(true);copy.innerHTML=svg.replaceAll('tone'+i,'lightTone'+i);const pos=(i%2*100)+'% '+(Math.floor(i/2)*50)+'%';
+for(const el of [mark,copy]){el.style.setProperty('--pos',pos);el.insertAdjacentHTML('beforeend','<div class="cut"></div>')}
+lamp.append(copy);return copy});
+const modes=[...document.querySelectorAll('#modes button')];
+let x=0,y=0,raf=0,timer,active=-1;
+function dim(){cancelAnimationFrame(raf);raf=0;lamp.classList.remove('on');trace.classList.remove('active')}
+function paint(){if(document.querySelector('.specimen:hover,#world:hover,#river:hover')){raf=0;dim();return}
+raf=0;let idx=0;
+parts.forEach((p,i)=>{const r=p.getBoundingClientRect(),a=artLayers[i];a.style.inset='auto';a.style.left='0';a.style.width='100%';a.style.height=r.height+'px';a.style.top=r.top+'px';a.style.setProperty('--offset',(i?r.top:r.top-p.offsetTop)+'px');if(y>=r.top&&r.height)idx=i;if(!i){a.style.top=(r.top-p.offsetTop)+'px';a.style.height=(r.height+p.offsetTop)+'px'}});
+lamp.style.setProperty('--lx',x+'px');lamp.style.setProperty('--ly',y+'px');lamp.classList.add('on');
+if(active!==idx){active=idx;let [d,t,c]=chapters[idx];trace.innerHTML='<b>'+d+' · '+t+'</b>'+c}
+trace.style.bottom=idx>=4?'auto':'63px';trace.style.top=idx>=4?'12px':'auto';trace.classList.toggle('active',document.body.dataset.view!=='paper'&&(y<innerHeight-160||idx>=4)&&!document.querySelector('#history').open);
+clearTimeout(timer);timer=setTimeout(()=>trace.classList.remove('active'),5200)}
+function draw(){if(!raf)raf=requestAnimationFrame(paint)}
+function view(v){document.body.dataset.view=v;modes.forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===v));x=innerWidth*.42;y=innerHeight*.45;draw()}
+modes.forEach(b=>b.onclick=()=>view(b.dataset.mode));
+light.addEventListener('click',()=>view('through'));
+function follow(e){if(e.target.closest("button,a,nav,.switches,#reel,.hint")){dim();return}if(e.target.closest('.specimen, #world, #river,dialog')){dim();return}if(e.target.closest('#modes'))return;x=e.clientX;y=e.clientY;draw()}
+for(let evt of ['pointermove','pointerdown'])document.addEventListener(evt,follow,{passive:true});
+for(let evt of ['resize'])addEventListener(evt,draw,{passive:true});
+document.documentElement.addEventListener('pointerleave',dim);addEventListener('blur',dim);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='Tab')dim()});
+view('through');cancelAnimationFrame(raf);raf=0;dim();
+
+const proof=document.createElement('dialog');proof.className='proof';document.body.append(proof);
+proof.innerHTML='<small></small><h2></h2><div class="cut"></div><p></p><button>Previous</button><button>Close</button><button>Next</button>';
+const [prev,closeProof,next]=proof.querySelectorAll('button');
+let page=0;
+function inspect(i){page=i;const [date,title,copy]=chapters[i];proof.style.setProperty('--pos',artLayers[i].style.getPropertyValue('--pos'));proof.querySelector('small').textContent='Plate 0'+(i+1)+' / '+date;proof.querySelector('h2').textContent=title;proof.querySelector('p').textContent=copy;prev.disabled=!i;next.disabled=i===5;if(!proof.open)proof.showModal()}
+prev.onclick=()=>inspect(page-1);next.onclick=()=>inspect(page+1);closeProof.onclick=()=>proof.close();
+const plates=document.createElement('button');plates.textContent='Plates';plates.onclick=()=>inspect(Math.max(0,active));document.querySelector('#modes').append(plates);
+hint.textContent='Move the light across the centre of each chapter. Select Plates to study all six engravings.';
+(()=>{
+const entries=["Anti-scan / anty-copy pattern","Anti-Stokes ink","Background pattern","Barcode","Blind embossing","Clear window","Diffractive identification feature DID","Diffractive optical element WinDOE","Dynamic colour shift G-switch","Foil stamping","Gravure printing","Guilloches","Half window","Hidden multi-colour (HMC) image","Hologram / Kinegram","Intaglio","Intaglio contrast effect (ICE)","IR-fluorescent Ink","Iridescent ink","IR-metameric inks","Kaleidoscope","Latent image","Latent image KIPP","Latent image MASK","Latent image PEAK","Latent image PEAK with iridescent covering","Latent Image with Multi-colour KIPP-effect PEAK-pixel","Latent scrambled image","Letterpress","Lithography","Magnetic ink","Metal coated image","Metallic effect Metalix","Metallic ink","Metallic patch GOLDswitch","Microperforation","Microprinting","Moire variable image (MVC, MVC+)","Offset","Omron rings","One-sided window Viewsafe","Optically variable device Latitude","Optically variable element with a polychrome effect AURORA","Optically variable element with colour shifting effect SWING","Optically variable ink (OVI)","Optically variable ink with embossing","Optically variable ink with polarizing effect","Optically variable magnetic ink (SPARK, OVMI)","Optically variable patch Jasper","Optiks window","Orlov effect","Planchettes","Pole feature","Rainbow printing","Screen printing","Security fibers","Security thread","See-through register","Self-verifying filter","Serial number","Shadow image","Substrate","Thermal ink","Transparent intaglio disappearing effect TIED","UV-fluorescent Hi-lites","UV-fluorescent Ink","Varifeye window","Varnish coating","Watermark","WinBoss embossing","WinVU feature"]
+;
+const families=[
+['Paper and watermarks',[61,68,60,51,55,35,56,57,39,2,11]],
+['Windows',[5,12,40,49,66,69,70,7]],
+['Printed detail',[10,15,16,28,29,38,50,54,36,59,3,4,67,63]],
+['Hidden images',[0,13,21,22,23,24,25,26,27,37,58]],
+['Moving light',[6,8,9,14,18,20,31,32,33,34,41,42,43,44,45,46,47,48,53]],
+['Special inks',[1,17,19,30,52,62,64,65]]];
+const box=document.createElement('dialog');box.id='cabinet';
+box.innerHTML='<div class="bar"><small>Currency of Ruin · Study room</small><button>Close ×</button></div><h2>Inside the paper</h2><select aria-label="Choose a feature">'+families.map(([title,ids])=>'<optgroup label="'+title+'">'+ids.map(i=>'<option value="'+i+'">'+entries[i]+'</option>').join('')+'</optgroup>').join('')+'</select><div class="sample"><div class="cut"></div><canvas width="1080" height="480"></canvas></div><p></p><input type="range" aria-label="Change light or viewing angle" min="0" max="100" value="64"><div class="bar"><button>Previous</button><span></span><button>Next</button></div><div class="bar"><a href="https://regulaforensics.com/glossary/banknotes/" target="_blank" rel="noopener">Regula glossary ↗</a><button>View on page</button></div>';
+document.body.append(box);
+const [quit,back,forward,apply]=box.querySelectorAll('button'),sel=box.querySelector('select'),slider=box.querySelector('input'),screen=box.querySelector('canvas'),ctx=screen.getContext('2d'),sample=box.querySelector('.sample');
+const open=document.createElement('button');open.textContent='Features';document.querySelector('#modes').append(open);
+const surface=document.createElement('canvas');surface.width=1080;surface.height=480;surface.id='extra';surface.setAttribute('aria-hidden','true');lamp.append(surface);
+let i=68,t=.64,live=false;sel.value='68';
+function draw(){
+const c=ctx,P=Math.PI,R=(n,f)=>{for(let j=0;j<n;j++)f(j)},has=(...a)=>a.includes(i),blue='#153c56',gold='#af7736',red='#973a29',white='#fffced',a=t*1080;
+c.clearRect(0,0,1080,480);c.save();
+function line(x,y,u,v,col=blue,w=1){c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.lineWidth=w;c.strokeStyle=col;c.stroke()}
+function circle(x,y,r,col,fill=true){c.beginPath();c.arc(x,y,r,0,P*2);if(fill){c.fillStyle=col;c.fill()}else{c.strokeStyle=col;c.lineWidth=2;c.stroke()}}
+function label(txt,x,y,size,col){c.fillStyle=col;c.textAlign='center';c.font=size+'px Georgia';c.fillText(txt,x,y)}
+function seal(x,y,r,col,n){c.save();c.translate(x,y);c.rotate(t*P);R(n,j=>{c.rotate(2*P/n);c.beginPath();c.ellipse(0,r*.62,r*.19,r*.46,0,0,2*P);c.strokeStyle=col;c.lineWidth=1.2;c.stroke()});c.restore()}
+let grad=c.createLinearGradient(a-520,30,a+400,420);
+let colors=has(9,31,32,33,34)?['#502c13','#c48b31','#fffad5','#986420','#f8d68a']:['#174960','#49b294','#ffeca9','#ad6279','#445388'];
+colors.forEach((v,k)=>grad.addColorStop(k/4,v));
+c.strokeStyle=blue;c.strokeRect(12,12,1056,456);c.strokeRect(17,17,1046,446);
+label('IRAQ     /     '+chapters[Math.max(active,0)][1].toUpperCase(),540,48,20,blue);
+if(has(68,60,61)){
+c.globalAlpha=.14+t*.7;
+R(4,j=>{c.save();c.translate(j%2?1080:0,j>1?480:0);c.scale(j%2?-1:1,j>1?-1:1);R(15,k=>line(20,25+k*8,25+k*8,20,blue,3));c.restore()});
+R(12,j=>seal(65+j%6*190,108+264*Math.floor(j/6),27,blue,18));
+c.shadowColor=white;c.shadowBlur=14;label('دجلة',228,285,105,blue);label('١٠٠',830,300,160,white);
+}else if(has(51,55,39,64,65,1,17,19,30,52)){
+let dark=has(64,65,1,17,19,30,52);if(dark){c.fillStyle='rgba(9,17,53,'+(.3+t*.65)+')';c.fillRect(0,0,1080,480)}
+R(180,j=>{let x=(j*713+i*13)%1080,y=(j*j*31+19*j)%480,col=['#e17765','#77edd2','#cfa8ff'][j%3];if(has(55,64))line(x,y,x+12*Math.sin(j),y+9,col,2);else if(has(51,39))circle(x,y,has(39)?6:3+j%7,has(39)?gold:col,i===51);else if(has(30,52))line(x,240,x,240+Math.sin(j)*170*Math.exp(-Math.abs(x-a)/120),'#82f4bb',3);else circle(x,y,2,col)});
+if(dark){c.globalAlpha=t;label(['بغداد','دجلة','العراق'][i%3],540,294,128,has(1,19)?'#90ffab':'#97dbff');line(a,0,a,480,white,2)}
+}else if(has(56,3,59,36)){
+if(i===56){c.fillStyle=grad;c.fillRect(192,0,78,480);R(6,k=>{c.fillStyle='rgba(243,235,214,'+(1-t)+')';c.fillRect(190,k*80,82,38);label('IQ',231,k*80+63,18,blue)})}
+if(i===3)R(103,j=>{line(270+j*5,137,270+j*5,332,blue,1+j*j%5)});
+if(i===36)R(24,j=>label(('BAGHDAD   ·   '+chapters[Math.max(active,0)][1]+'   ·   ').repeat(8),540,75+j*15,9+t*5,blue));
+else label('LAO   ٠١   IQ   0000'+(Math.max(0,active)+1),610,i===3?390:250,32+18*t,red)
+}else if(has(35,57,11,2,20)){
+if(i===35){R(54,k=>circle(540+150*Math.cos(k*P/27),240+150*Math.sin(k*P/27),4+t*3,white));R(22,k=>circle(540,133+k*10,4,white))}
+else if(i===57){R(12,k=>{let q=k*P/6;circle(540+100*Math.sin(q)+(k%2?1:-1)*(1-t)*155,240+100*Math.cos(q),28,k%2?red:blue,false)})}
+else R(i===2?12:3,k=>seal(i===2?90+k%6*180:210+330*k,i===2?148+196*Math.floor(k/6):240,i===2?74:145,k%2?red:blue,32+i));
+}else if(families[1][1].includes(i)){
+c.fillStyle='rgba(235,225,201,'+(i===12?.47:.88)+')';c.beginPath();c.rect(0,0,1080,480);c.ellipse(540,240,138+t*64,175,0,0,2*P);c.fill('evenodd');seal(540,240,174,grad,36+i%12);label(t>.52?'بغداد':'دجلة',540,275,80,has(40,69)?white:grad);
+}else if(families[3][1].includes(i)){
+c.save();c.beginPath();c.rect(23,55,1034,395);c.clip();R(280,j=>line(j*5-200,0,j*5+30,480,blue,1));c.globalAlpha=.16+.8*Math.abs(Math.sin(t*P));label(i===27&&t<.45?'د ج ل ة':'دجلة',540,323,218,has(13,25,26)?grad:red);R(180,j=>line(j*7,0,j*7+400*t,480,blue,1));c.restore()
+}else if(has(4,15,16,28,63,45,69)){
+c.globalAlpha=i===63?1-t:1;label('بغداد',540+8*t,307,185,white);label('بغداد',534+8*t,301,185,i===4?'#bda986':blue);R(60,j=>line(250,115+j*4,830,115+j*4,'#fff8',1))
+}else if(i===62){c.globalAlpha=1-t;label('ذاكرة',540,304,171,red)}
+else{
+let pigment=has(10,29,38,54)?blue:grad;
+if(has(10,54))R(1500,k=>circle(155+k%75*10,120+Math.floor(k/75)*12,1+t*2,blue));
+seal(247,240,148,pigment,30+i%26);seal(833,240,148,pigment,30+i%26);
+label(has(14,6,41,48)&&t<.5?'دجلة':'العراق',540,291,115,pigment);
+if(has(47,43,67,46)){c.fillStyle=grad;c.globalAlpha=.47;c.fillRect(a-55,0,110,480)}
+}
+c.restore();sample.querySelector('.cut').style.opacity=has(68,60,61)?.08+t*.85:.36;
+if(live){let l=surface.getContext('2d');l.clearRect(0,0,1080,480);l.drawImage(screen,0,0)}
+}
+const wall=document.createElement('div');wall.id='wall';wall.setAttribute('aria-hidden','true');document.body.append(wall);
+const originalI=i,originalT=t;
+for(let k=0;k<71;k++){
+i=k;t=.24+(k%7)*.09;draw();
+let tile=document.createElement('canvas');tile.width=360;tile.height=160;tile.getContext('2d').drawImage(screen,0,0,360,160);wall.append(tile)
+}
+i=originalI;t=originalT;draw();
+function refresh(){i=Number(sel.value);box.querySelector('span').textContent=(sel.selectedIndex+1)+' / '+sel.options.length;box.querySelector('p').textContent=['Vary the light to examine the paper, thread and marks.','Tilt the window over the engraving.','Inspect the texture and contrast of the print.','Change the angle to uncover the hidden lettering.','Tilt the paper to move the reflection.','Vary the simulated exposure to see the ink respond.'][families.findIndex(f=>f[1].includes(i))]+' Artistic simulation.';draw()}
+sel.onchange=refresh;slider.oninput=()=>{t=slider.value/100;draw()};
+sample.onpointermove=e=>{let r=sample.getBoundingClientRect();t=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));slider.value=t*100;draw()};
+back.onclick=()=>{sel.selectedIndex=(sel.selectedIndex+70)%71;refresh()};forward.onclick=()=>{sel.selectedIndex=(sel.selectedIndex+1)%71;refresh()};
+quit.onclick=()=>box.close();open.onclick=()=>{sample.style.setProperty('--pos',artLayers[Math.max(0,active)].style.getPropertyValue('--pos'));refresh();box.showModal()};
+function stop(){live=false;surface.hidden=true;open.textContent='Features'}
+stop();modes.forEach(b=>b.addEventListener('click',stop));light.addEventListener('click',stop);
+apply.onclick=()=>{box.close();view('through');live=true;surface.hidden=false;open.textContent='Features ◉';draw()};
+document.addEventListener('pointermove',e=>{if(live&&!box.open){t=e.clientX/innerWidth;slider.value=t*100;draw()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.open)stop()});
+})();
+;(()=>{
+const refs=[["/art/currency-of-ruin/0.jpg","/art/currency-of-ruin/"],["/art/currency-of-ruin/2.jpg","/art/currency-of-ruin/"],["/art/currency-of-ruin/4.jpg","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/04-f.webp","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/05-f.webp","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/06-f.webp","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/07-f.webp","/art/currency-of-ruin/"],["/art/currency-of-ruin/6.jpg","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/09-f.webp","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/10-f.webp","/art/currency-of-ruin/"],["/projects/currency-of-ruin/notes/11-f.webp","/art/currency-of-ruin/"]],iraq=["/art/currency-of-ruin/0.jpg", "/art/currency-of-ruin/1.jpg"],anfal='/projects/currency-of-ruin/media9d84b28fda.webp',montage=document.querySelector('#archive figure img').src;
+const names=['Iraq · Saddam Hussein','North Korea · Kim Il Sung','China · Mao Zedong','Germany · Adolf Hitler','Soviet Union · Joseph Stalin','Libya · Muammar Gaddafi','Zimbabwe · Robert Mugabe','Cambodia · Pol Pot','Yugoslavia · Slobodan Milošević','Romania · Nicolae Ceaușescu','Venezuela · Hugo Chávez'];
+const years=['100 dinars · 2002','100 won · 1992','10 yuan · 1965','100 Reichsmark · 1935','100 roubles · 1947','10 dinars · 1980','100 trillion dollars · 2008','No circulating note · 1975','500 billion dinara · 1993','100 lei · 1966','100 bolívares · 2007'];
+const cuts=[[7,6,512,204],[532,3,493,207],[1044,3,478,207],[13,274,505,204],[538,274,485,204],[1045,274,473,204],[12,539,504,187],[538,539,485,187],[1048,539,470,187],[14,787,502,168],[540,787,479,168]];
+const bar='<div class="switches"><button>Original</button><button>UV light</button><button>Artwork</button></div>';
+function wire(el,controls){
+el.classList.add('specimen');el.tabIndex=0;el.setAttribute('aria-label','Move the UV light with the pointer or arrow keys');
+let xx=50,yy=50;
+function set(x,y){xx=Math.min(100,Math.max(0,x));yy=Math.min(100,Math.max(0,y));el.style.setProperty('--cx',xx+'%');el.style.setProperty('--cy',yy+'%')}
+function sweep(e){let r=el.getBoundingClientRect();set(100*(e.clientX-r.left)/r.width,100*(e.clientY-r.top)/r.height);dim()}
+el.addEventListener('pointermove',sweep);el.addEventListener('pointerdown',sweep);el.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();set(xx+(e.key==='ArrowRight'?5:e.key==='ArrowLeft'?-5:0),yy+(e.key==='ArrowDown'?5:e.key==='ArrowUp'?-5:0))}};
+const keys=controls.querySelectorAll('button');
+keys.forEach((b,j)=>b.onclick=()=>{el.classList.toggle('full',j===2);modes[j===1?2:0].click();if(j===2)el.classList.add('full');dim()});
+el.addEventListener('click',e=>{e.stopPropagation();if(document.body.dataset.view!=='uv')el.classList.toggle('full')});
+}
+modes.forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.specimen').forEach(e=>e.classList.remove('full'))));
+plate.onpointerleave=null;plate.style.transform='none';
+plate.replaceChildren();plate.insertAdjacentHTML('afterend',bar);
+wire(plate,plate.nextElementSibling);
+function pair(el,original,art,title){el.innerHTML='<img class="under" alt="Historical Iraqi note" src="'+original+'"><div class="vision"><img class="artwork" alt="'+title+'" src="'+art+'"></div>'}
+pair(plate,iraq[0],pics[0],'Iraq · Study II');
+light.hidden=true;light.style.display='none';hint.textContent='Move the UV light across the 2002 Iraqi note to reveal the city behind the portrait.';
+document.querySelector('.legend small').textContent='Iraq  /  100 dinars  /  Study II';
+const world=document.createElement('div');world.id='world';document.querySelector('#archive').prepend(world);
+world.innerHTML='<small>International studies · 01 to 11</small><h3>Who takes the place of whom?</h3><select aria-label="Choose a country">'+names.map((n,j)=>'<option>'+String(j+1).padStart(2,'0')+' / '+n+'</option>').join('')+'</select><div class="specimen"></div>'+bar+'<p class="credit"></p><small>Artistic reinterpretations · Historical references may differ in date and denomination</small><div class="switches"><button>← Previous</button><button>Next →</button></div>';
+let choose=world.querySelector('select'),stage=world.querySelector('.specimen'),credit=world.querySelector('.credit');wire(stage,stage.nextElementSibling);
+function change(j){
+choose.selectedIndex=j;stage.classList.remove('full');const [x,y,w,h]=cuts[j],ref=refs[j];
+stage.dataset.j=j;stage.style.aspectRatio=w+'/'+h;
+stage.innerHTML='<div class="empty">Cambodia · Money abolished in 1975</div><div class="vision"><div class="artwork" role="img"></div></div>';
+const pic=stage.querySelector('.artwork');pic.setAttribute('aria-label',names[j]+' · fictional study');Object.assign(pic.style,{backgroundImage:'url('+montage+')',backgroundSize:153600/w+'% '+102400/h+'%',backgroundPosition:100*x/(1536-w)+'% '+100*y/(1024-h)+'%'});
+credit.textContent=years[j]+' · ';
+if(ref){
+const img=new Image();img.className='under';img.referrerPolicy='no-referrer';img.alt=years[j];stage.firstChild.textContent='Loading historical reference…';
+img.onerror=()=>{img.remove();stage.firstChild.textContent='Reference unavailable here. Open the source below or select Artwork.'};
+img.onload=()=>stage.firstChild.textContent='';stage.insertBefore(img,stage.lastChild);img.src=ref[0];
+if(j===6)credit.append('Detail only · ');if(j){let a=document.createElement('a');a.href=ref[1];a.textContent='Full collection ↗';a.target='_blank';a.rel='noopener';credit.append(a)}else credit.append('Iraq detail comparison')
+}else credit.append('A deliberate blank. The portrait under UV is an invented note.');
+}
+choose.onchange=()=>change(choose.selectedIndex);world.lastChild.firstChild.onclick=()=>change((choose.selectedIndex+10)%11);world.lastChild.lastChild.onclick=()=>change((choose.selectedIndex+1)%11);change(0);
+let river=document.createElement('div');river.id='river';document.querySelector('#archive').append(river);
+river.innerHTML='<small>Iraq · Reverse studies</small><h3>What the portrait leaves out</h3><div class="specimen"></div>'+bar+'<div class="switches"><button>Baghdad · 2003</button><button>Anfal · 1988</button></div><p>Two separate histories. The first study imagines Baghdad during the invasion. The second recalls the Iraqi government’s Anfal campaign against the Kurds.</p><h3>A river of notes</h3><video playsinline controls loop muted preload="none" aria-label="Banknote leaves in motion" src="/projects/currency-of-ruin/mediab30ee060bf.mp4" poster="/projects/currency-of-ruin/mediaf7a0e347ba.webp"></video><div class="pair"><img alt="River of fictional banknotes" src="/projects/currency-of-ruin/mediaf7a0e347ba.webp"><img alt="Turquoise banknote leaves" src="/projects/currency-of-ruin/media2ca5a248b0.webp"></div>';
+const rev=river.querySelector('.specimen');wire(rev,rev.nextElementSibling);const reverse=j=>pair(rev,iraq[1],j?anfal:pics[2],j?'Anfal':'Baghdad');reverse(0);
+rev.nextElementSibling.nextElementSibling.querySelectorAll('button').forEach((b,j)=>b.onclick=()=>reverse(j));
+document.body.insertAdjacentHTML('beforeend','<div aria-hidden="true" id="strata"></div>');
+parts.forEach(p=>p.insertAdjacentHTML('beforeend','<div aria-hidden="true" class="inlay"></div>'));
+const reel=document.createElement('div');reel.id='reel';
+reel.innerHTML='<div class="pin"><small>Baghdad &nbsp; / &nbsp; 100 dinars</small><h2>What the paper remembers</h2><div class="turn"><div class="face"><img alt="Original Iraqi banknote"><img alt="Portrait merging with the city"></div><img class="back" alt="Baghdad street artwork"></div><p aria-live="polite"></p><div class="gauge"></div><a href="#works">Skip to collection ↓</a></div>';
+document.querySelector('#works').before(reel);
+const frames=reel.querySelectorAll('img');[iraq[0],pics[0],pics[2]].forEach((src,j)=>frames[j].src=src);
+const pin=reel.firstChild,caption=pin.querySelector('p'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let last=-1;
+function scrub(){dim();
+const r=reel.getBoundingClientRect(),clamp=n=>Math.max(0,Math.min(1,n)),p=clamp(-r.top/Math.max(1,r.height-pin.offsetHeight)),flip=clamp((p-.52)/.27);
+document.body.classList.toggle('watching',r.top<innerHeight*.45&&r.bottom>innerHeight*.52);
+frames[1].style.clipPath='inset(0 '+(100-100*clamp((p-.06)/.36))+'% 0 0)';
+pin.querySelector('.turn').style.transform='rotateY('+180*flip+'deg)';
+pin.style.setProperty('--progress',p);
+const step=reduce.matches?3:p<.23?0:flip<.5?1:2;
+if(last!==step){caption.textContent=['The state chose the portrait. Scroll to look closer.','The skyline enters the portrait.','Turn the note over. Who lived on this street?','The original, the altered portrait and the street.'][step];last=step}
+}
+addEventListener('scroll',scrub,{passive:true});addEventListener('resize',scrub);reduce.addEventListener('change',scrub);scrub();
+modes[2].click();dim();
+})();
+</script><script>
+(()=>{
+const sync=()=>document.querySelectorAll('.specimen').forEach(el=>{
+const bar=el.nextElementSibling;
+if(!bar?.matches('.switches'))return;
+const mode=el.classList.contains('full')?2:document.body.dataset.view==='uv'?1:0;
+bar.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+if(el.matches('.plate'))document.querySelector('header .hint').textContent=[
+'The original Iraqi note. Select UV light to uncover Baghdad.',
+matchMedia('(pointer:coarse)').matches?'Slide a finger across the portrait to reveal Baghdad.':'Move across the portrait to reveal Baghdad, or focus the note and use the arrow keys.',
+'Study II. The city takes the place of the portrait.'
+][mode]
+});
+const observer=new MutationObserver(sync);
+observer.observe(document.body,{attributes:true,attributeFilter:['data-view']});
+document.querySelectorAll('.specimen').forEach(el=>observer.observe(el,{attributes:true,attributeFilter:['class']}));
+sync();
+})();
+</script><style>
+#intaglio,#lightfield{position:fixed;inset:0;pointer-events:none;z-index:8}
+#intaglio{opacity:.17;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,black,#0003 23%,#0001 50%,#0003 77%,black)}
+#lightfield{z-index:13;opacity:0;transition:opacity .15s;mask-image:radial-gradient(circle var(--r) at var(--x) var(--y),black 0%,#000e 45%,transparent 100%);background:radial-gradient(circle var(--r) at var(--x) var(--y),#101544fa,#211654eb 55%,#5044c0aa);overflow:hidden}
+body[data-view=uv] #lamp{display:none}
+body[data-view=uv] #lightfield.show{opacity:1}
+#lightfield canvas{position:absolute;inset:0;opacity:.5;mix-blend-mode:screen}
+#lightfield .portraitInk{position:absolute;aspect-ratio:1;width:calc(var(--r)*1.62);background-image:var(--plateImage);background-size:200% 300%;filter:invert(1) sepia(1) hue-rotate(119deg) saturate(2);mix-blend-mode:screen;mask-image:radial-gradient(closest-side,black 55%,transparent 100%);transform:translate(-50%,-50%)}
+#lightfield .legendInk{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;color:#c3ffe4;font:600 clamp(10px,1vw,14px) monospace;letter-spacing:.1em;text-shadow:0 1px 3px #14144c,0 0 6px #171452}
+@media print{#intaglio,#lightfield{display:none}}
+body .mark .cut{display:none!important} #lightfield canvas{display:none} #lightfield .portraitInk{opacity:.98} </style>
+<script>
+(()=>{
+const base=document.createElement('canvas'),lens=document.createElement('div'),net=document.createElement('canvas'),stamp=document.createElement('div'),label=document.createElement('div');
+stamp.style.setProperty('--plateImage',getComputedStyle(document.querySelector('.cut')).backgroundImage);base.id='intaglio';lens.id='lightfield';stamp.className='portraitInk';label.className='legendInk';lens.append(net,stamp,label);document.body.append(base,lens);
+for(const el of [base,lens])el.setAttribute('aria-hidden','true');
+const titles=['TIGRIS   دجلة','OIL   النفط','ANFAL   الأنفال','FOOD   الغذاء','BAGHDAD   بغداد','MEMORY   الذاكرة'];
+const zones=[...document.querySelectorAll('header,section,footer')];
+let X,Y,frame=0,last=-1,rad;
+function engrave(canvas,uv,chapter){
+const w=innerWidth,h=innerHeight,c=canvas.getContext('2d');
+canvas.width=w*2;canvas.height=h*2;canvas.style.width=w+'px';canvas.style.height=h+'px';c.scale(2,2);
+for(let j=0;j<2;j++){
+ c.strokeStyle=uv?['#789aff','#78ffda'][j]:['#28617d','#907449'][j];c.lineWidth=uv?.52:.6;
+ c.beginPath();
+ for(let n=-50;n<h+50;n+=5){
+ for(let a=0;a<w+5;a+=4){
+ const b=n+18*Math.sin(a*.019+n*.013+j*3)+9*Math.cos(a*.026-n*.015+chapter);
+ if(!a)c.moveTo(a,b);else c.lineTo(a,b)
+ }}c.stroke()
+}
+for(let side of [0,1])for(let row=0;row<h/280+1;row++){
+ c.save();c.translate(side?w-12:12,row*280+110);c.strokeStyle=uv?'#ffc999':'#1f4a6c';c.lineWidth=.48;
+ for(let i=0;i<64;i++){c.rotate(Math.PI/32);c.beginPath();c.ellipse(47,0,62,15+chapter,0,0,Math.PI*2);c.stroke()}
+ c.restore()
+}
+if(uv)for(let k=0;k<700;k++){c.fillStyle=['#7affd0','#ed9bb7','#eac687'][k%3];c.save();c.translate((k*317.2)%w,(k*k*13.4+chapter*17)%h);c.rotate(k);c.fillRect(0,0,1.3,7);c.restore()}
+}
+
+const field=document.createElement('div');
+field.style.cssText='position:absolute;inset:0;pointer-events:none;will-change:transform';
+stamp.remove();label.remove();lens.append(field);
+let sheets=[];
+function arrange(){
+ const w=document.documentElement.clientWidth,h=document.documentElement.scrollHeight;
+ const top=s=>document.querySelector(s).getBoundingClientRect().top+scrollY;
+ const bounds=[0,top('#reel'),top('#archive'),top('#river'),top('#street'),top('#contact'),h];
+ const ns='http://www.w3.org/2000/svg';
+ field.replaceChildren();sheets=[];
+ const river=document.createElementNS(ns,'svg');
+ river.setAttribute('width',w);river.setAttribute('height',h);river.style.position='absolute';field.append(river);
+ const line=(d,colour,weight,opacity)=>{
+ let p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke',colour);p.setAttribute('stroke-width',weight);p.setAttribute('opacity',opacity);river.append(p)};
+ const bank=(y,k)=>w*(.5+.295*Math.sin(y/421-.8)+.084*Math.sin(y/139+k*.004))+(k-35)*(w/100)*(1+.25*Math.sin(y/193)) + 6*Math.sin(y/37+k*.12);
+ for(let k=0;k<71;k++){
+ let d='';for(let y=0;y<h+12;y+=12)d+=(y?'L':'M')+bank(y,k).toFixed(1)+' '+y;
+ line(d,k%7?'#79fadd':'#ffce98',k%7?.55:1.2,k%7?.37:.69)}
+ const words=[
+ ['The Tigris runs through Baghdad.','A bridge connects the two banks.'],
+ ['1980  /  Oil earnings: about $26 billion','1981  /  About $10 billion','What could a household still afford?','What went unbuilt?'],
+ ['1988  /  Kurdish villages destroyed','Who could return?'],
+ ['March 1997  /  Food shipments arrive','Oil had left three months earlier.','What reached the family table?'],
+ ['2003  /  The skyline enters the portrait.','Turn the note over. Look for the street.'],
+ ['Which street do you remember?']];
+ for(let i=0;i<6;i++){
+ const y=bounds[i],height=bounds[i+1]-y;
+ sheets.push([y,i]);
+ const cx=w*(w<650?.5:i%2?.79:.21),cy=y+height*(i===0?.34:i===1?.59:.46);
+ const size=Math.min(w*.94,Math.max(360,w*.52),height*1.12);
+ const art=stamp.cloneNode(),caption=label.cloneNode();
+ art.style.width=size+'px';art.style.left=cx+'px';art.style.top=cy+'px';
+ art.style.backgroundPosition=(i%2*100)+'% '+Math.floor(i/2)*50+'%';
+ caption.style.left=cx+'px';caption.style.top=cy+size*.31+'px';
+ caption.textContent='0'+(i+1)+'  ·  '+titles[i];field.append(art,caption);
+ words[i].forEach((word,j)=>{
+ const yy=y+height*(j+.66)/words[i].length;
+ const tag=label.cloneNode();tag.textContent=word;
+ tag.style.cssText='text-align:center;white-space:normal;width:min(70vw,250px);line-height:1.6;color:#ffdfa3;left:'+w*(w<650?.5:i%2?.19:.81)+'px;top:'+yy+'px';field.append(tag)
+ })
+ }
+ queue()
+}
+function size(){rad=Math.min(245,Math.max(125,innerWidth*.175));lens.style.setProperty('--r',rad+'px');engrave(base,false,0);last=-1;arrange()}
+new ResizeObserver(arrange).observe(document.body);
+function refresh(){
+ frame=0;if(X==null)return;
+ const t=document.elementFromPoint(X,Y);
+ if(!t||document.body.dataset.view!=='uv'||t.closest('dialog,button,input,summary,select,a,video,.specimen,figure img,.pin img,#modes')||document.querySelector('dialog[open]')){lens.classList.remove('show');return}
+
+ field.style.transform='translateY('+(-scrollY)+'px)';
+ let i=0;for(const [top,id] of sheets)if(top<=Y+scrollY)i=id;
+ 
+ net.style.transform='translateY('+(-scrollY%innerHeight)+'px)';net.style.filter='drop-shadow(0 '+innerHeight+'px 0 #89cfef)';
+ net.style.height=innerHeight+'px';
+ lens.style.setProperty('--x',X+'px');lens.style.setProperty('--y',Y+'px');
+ lens.classList.add('show')
+}
+function queue(){if(!frame)frame=requestAnimationFrame(refresh)}
+function hide(){X=null;lens.classList.remove('show')}
+for(const e of ['pointermove','pointerdown'])document.addEventListener(e,event=>{X=event.clientX;Y=event.clientY;queue()},{passive:true});
+addEventListener('scroll',queue,{passive:true});addEventListener('resize',size);addEventListener('blur',hide);document.documentElement.addEventListener('pointerleave',hide);document.addEventListener('keydown',hide);size()
+})();
+</script>
+</html>
